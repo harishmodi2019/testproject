@@ -1,0 +1,148 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    height: auto;
+    margin-bottom: 24px;
+    margin-top: 16px;
+  }
+  
+  .full_card_div{
+    border: 0.2px solid lightsteelblue;
+    border-radius: 8px;
+    margin: 0 0 16px 0;
+  }
+  
+  .heading_section {
+    background-color: lightsteelblue;
+    height: 4.5rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    border-radius: 8px 8px 0px 0px;
+  }
+  
+  .describe_category {
+    width: 100%;
+    font-size: 17px;
+    color: #000;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+  
+  .card_description_section {
+    gap: 2rem;
+    flex-direction: column;
+  }
+  
+  .card_description_section h5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    margin: 8px 16px 8px 0px;
+    color: #000;
+  }
+  
+  .basic_list_item {
+    font-size: 14px;
+    flex-direction: column;
+    display: inline-flex;
+    gap: 8px;
+    list-style: none;
+    color: rgb(68, 68, 68);
+  }
+  .basic_list_item img{
+    height: 11px;
+    width: 11px;
+    margin: 4px 0 0 0;
+  }
+  
+  .card_price_p {
+    text-decoration: line-through;
+    font-size: 15px;
+  }
+  
+  /* .basic_list_item li {
+    font-size: 13px;
+    color: #000;  
+  } */
+  
+  /* .individual_list_item {
+    display: inline-flex;
+    color: rgb(104, 103, 103);
+  } */
+  
+  /* .card_footer_section {
+    background-color: #AAC9FF;
+    color: white;
+  } */
+  
+  /* ------------- button css ----------  */
+  
+  .card_btn_div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  
+  .buy_now_section {
+    background-color:#80848fff;
+    border: none;
+    width: 100px;
+    height: 37px;
+    font-size: 16px;
+    color: #fff;
+    cursor: pointer;
+    padding: 7px;
+    border-radius: 20px;
+  }
+  
+  /* .buy_now_section:hover {
+    background-color: #73d5e2ff;
+    color: #fff;
+  } */
+  
+  .show_more_btn {
+    background-color: lightsteelblue;
+    color: #000;
+    border: none;
+    font-size: 16px;
+    width: 138px;
+    height: 37px;
+    right: 0;
+    cursor: pointer;
+    padding: 7px;
+    border-radius: 20px;
+  }
+  
+  .show_more_btn:hover {
+    background: #56b9c6ff;
+    color: #fff;
+  }
+  
+  .price_sub_section {
+    display: flex;
+    margin-left: 3rem;
+    flex-direction: row;
+    gap: 2rem;
+    font-weight: 500;
+    text-align: center;
+  }
+  
+  .strike_through_section {
+    text-decoration: line-through;
+    color: black;
+  }
+  
+  .footer_sub_section {
+    font-size: 15.5px;
+    color: #388e3c;
+    cursor: pointer;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    padding: 0 0 0 40px;
+  }
+  

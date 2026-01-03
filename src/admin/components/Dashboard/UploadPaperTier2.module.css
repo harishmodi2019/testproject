@@ -1,0 +1,149 @@
+/* .create_paper_tier2_h1 {
+    font-size: 21px;
+    margin-bottom: 20px;
+    padding: 0 0 0 6px;
+    text-align: center;
+    color: #787878;
+}
+
+.exam_mode_select {
+    margin-top: 10px;
+    display: block;
+    font-size: 14px;
+    color: #333;
+}
+
+.exam_mode_value {
+    width: 100%;
+    padding: 8px 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.paper_code {
+    margin-top: 10px;
+    display: block;
+    font-size: 14px;
+    color: #333;
+}
+
+.exam_mode_selected {
+    width: 100%;
+    padding: 8px 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.positiveMark{
+    width: 100%;
+    padding: 8px 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px; 
+}
+
+.negativeMark{
+    width: 100%;
+    padding: 8px 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;  
+} */
+
+
+.papercode_add_h1 {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color:#787878;
+  }
+  
+  .paper_code {
+    margin-top: 10px;
+  }
+  
+  .exam_mode_select {
+    margin-top: 10px;
+  }
+  
+  .exam_mode_select > select { 
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    border: 1px solid #cac9c9;
+    outline: none;
+  }
+  
+  .papercodeaddcontainer {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .docx_reader_container {
+     margin-top: 20px;
+  }
+  
+  .formData > form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  
+  .product_name > label {
+    width:100%;
+  
+  }
+  
+  .papercodeaddinput,
+  .papercodeaddselect {
+    padding: 8px 0px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    margin-bottom: 10px; 
+  }
+  
+  .markinginput {
+    margin-top: 10px;
+  }
+  
+  .markinginput label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .markinginput input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    outline: none;
+  }
+  
+  .submit_button_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  .submit_button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }

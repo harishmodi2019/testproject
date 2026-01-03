@@ -1,0 +1,337 @@
+.carousel {
+  position: relative;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #97e1f5; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.carousel-content {
+  height: 200px; 
+  cursor: pointer;
+}
+.title_div .sub_title{
+  font-size: 11.6px;
+  color: #000;
+  font-weight: bolder;
+}
+.carousel-slide{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  position: relative;
+  top: 10%;
+  font-family: Arial, sans-serif;
+}
+
+.title_div{
+  position: relative;
+  top: 5%;
+}
+
+/* .title_div :hover{
+  color: red;
+} */
+
+.title_div h2{
+  font-size: 32px;
+  font-weight: bold;
+  color: #000;
+}
+
+.title_div p{
+  font-size: 24px;
+  font-weight: 600;
+  color: #000;
+}
+
+.price_div .tests {
+  font-size: 18px;
+  color: #333;
+}
+
+.carousel-pricing {
+  margin: 10px 0;
+}
+
+.carousel-pricing .price {
+  font-size: 42px;
+  font-weight: bold;
+  color: #000;
+}
+
+.carousel-pricing .original-price {
+  font-size: 32px;
+  text-decoration: line-through;
+  color: #282727;
+  margin-left: 10px;
+}
+
+.carousel-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.carousel-subtitle {
+  font-size: 20px;
+  color: #000;
+  font-weight: bold;
+}
+
+.carousel-tests {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #555;
+}
+
+.carousel-pricing {
+  margin: 10px 0;
+}
+
+.discounted-price {
+  font-size: 30px;
+  font-weight: bold;
+  color: #000;
+}
+
+.original-price {
+  text-decoration: line-through;
+  font-size: 20px;
+  color: #888;
+  margin-left: 10px;
+}
+
+.carousel-offer-time {
+  font-size: 16px;
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.carousel-prev,
+.carousel-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 30px;
+  color: #555;
+  cursor: pointer;
+}
+
+.carousel-prev {
+  left: 20px;
+}
+
+.carousel-next {
+  right: 20px;
+}
+
+.carousel-prev:hover,
+.carousel-next:hover {
+  color: #000;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.carousel-dots .dot {
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  background-color: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.carousel-dots .dot.active {
+  background-color: #000;
+}
+
+/* Right Section: Offer Time */
+.offer_div .offer-time {
+  font-size: 24px;
+  color: red;
+  font-weight: bold;
+}
+
+.total_test_no {
+  font-size: 36px;
+  font-weight: 500;
+  color: #000;
+}
+
+
+
+/* Offer Section Styling */
+.offer_div {
+  position: relative;
+  top: 8%;
+  font-family: Arial, sans-serif;
+  color: red;
+  font-weight: bold;
+}
+
+.offer-title {
+  font-size: 32px;
+  margin: 0;
+}
+
+.offer-today {
+  font-size: 23px;
+  margin: 5px 0; /* Add spacing between lines */
+}
+
+.offer-time {
+  font-size: 24px;
+  margin: 0;
+}
+
+
+/* Media Queries for Responsiveness */
+
+/* Tablet Devices */
+@media (max-width: 992px) {
+  .carousel-slide {
+    grid-template-columns: 1fr; /* Stack content vertically */
+    gap: 0px;
+    text-align: center;
+  }
+
+  .carousel-content {
+    height: auto; 
+  }
+
+  .title_div{
+    top: 0%;
+  }
+
+  .title_div h2 {
+    font-size: 30px;
+  }
+
+  .title_div p {
+    font-size: 24px;
+  }
+
+  .price_div .total_test_no {
+    font-size: 16px;
+  }
+
+  .carousel-pricing{
+    margin: 1px 0;
+  }
+
+  .carousel-pricing .price {
+    font-size: 36px;
+  }
+
+  .carousel-pricing .original-price {
+    font-size: 26px;
+    margin-bottom: 0px;
+  }
+
+  .offer_div {
+    top: 0%;
+  }
+
+  .offer-title {
+    font-size: 28px;
+  }
+
+  .offer-today {
+    font-size: 20px;
+  }
+
+  .offer-time {
+    font-size: 24px;
+  }
+
+  .carousel-prev,
+  .carousel-next {
+    font-size: 24px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 576px) {
+  .carousel {
+    padding: 10px;
+  }
+
+  .carousel-content {
+    height: auto; 
+  }
+
+  .carousel-slide {
+    grid-template-columns: 1fr; /* Stack vertically */
+    gap: 0px;
+    text-align: center;
+  }
+  .title_div{
+    top: 0%;
+  }
+
+  .title_div h2 {
+    font-size: 24px;
+  }
+
+  .title_div p {
+    font-size: 22px;
+    margin-bottom: 0px;
+  }
+
+  .price_div .total_test_no {
+    font-size: 15px;
+    margin-bottom: 0px;
+  }
+
+  .carousel-pricing{
+    margin: 1px 0;
+  }
+
+  .carousel-pricing .price {
+    font-size: 28px;
+    margin-bottom: 2px;
+  }
+
+  .carousel-pricing .original-price {
+    font-size: 20px;
+    margin-bottom: 0px;
+  }
+
+  .offer_div {
+    top: 0%;
+  }
+
+  .offer-title {
+    font-size: 24px;
+  }
+
+  .offer-today {
+    font-size: 18px;
+  }
+
+  .offer-time {
+    font-size: 20px;
+  }
+
+  .carousel-prev,
+  .carousel-next {
+    font-size: 20px;
+    top: 45%;
+  }
+
+  .carousel-dots .dot {
+    width: 10px;
+    height: 10px;
+  }
+}

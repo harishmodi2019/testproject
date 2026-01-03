@@ -1,0 +1,80 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 10;
+  background: rgba(105, 105, 105, 0.75);
+}
+
+.updateOverlayModel {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 20vh;
+  background-color: whitesmoke;
+  left: 30%;
+  z-index: 100;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 8px;
+  gap: 15px;
+  height: auto;
+  width: 52%;
+  overflow-y: auto;
+}
+.product_purchase_section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 10px;
+}
+
+.arrange_section h4 {
+  color: #000;
+  padding: 4px;
+  font-size: 20px;
+}
+.arrange_section h5 {
+  border: 1px solid #000;
+  padding: 8px;
+  font-size: 18px;
+}
+
+.pay_now_btn {
+  background-color: #77a7ff;
+  color: #fff;
+  margin: 0 8px 12px 8px;
+  border-radius: 28px;
+}
+.pay_now_btn button {
+  background-color: #77a7ff;
+  color: #fff;
+  width: 100%;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 17px;
+}
+
+.scratch_card_div {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin: 0 0 0 10px;
+}
+.scratch_card_div p {
+  font-size: 14px;
+  color: seagreen;
+}
+.apply_code_btn {
+  height: 20px;
+  background: #80848fff;
+  color: rgb(228, 226, 226);
+  font-size: 12px;
+  font-weight: lighter;
+  width: 80px;
+  cursor: pointer;
+  border: none;
+}

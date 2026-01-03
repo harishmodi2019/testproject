@@ -1,0 +1,111 @@
+/* SSCExamTestPass.module.css */
+
+/* Heading Section */
+.heading_of_individual_sub_section {
+    /* text-align: center; */
+    margin-bottom: 20px;
+    padding-left: 16px;
+  }
+  
+  .heading_of_individual_sub_section h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .heading_of_individual_sub_section p {
+    font-size: 18px;
+    color: #666;
+  }
+  
+  /* Card Section */
+  .individual_card_section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Test Pass Card */
+  .testseries-testpass-div {
+    box-shadow: 0 2px 10px 0 rgba(0, 0, 0, 0.05);
+    padding: 15px;
+    margin-bottom: 50px;
+    /* width: 300px;  */
+    background-color: #fff;
+    border-radius: 10px;
+    text-align: center;
+  }
+  .testseries_testpass_div{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    background: azure;
+    align-items: center;
+    padding: 6px;
+    margin: 8px;
+    border: 1px solid silver;
+  }
+  .price_para{
+    margin: 85px 0 0 0;
+  }
+  
+  .testseries-testpass-div h4 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .testseries_testpass_div img {
+    height: 200px;
+    width: 200px;
+  }
+  
+  .testseries-testpass-div p {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  /* Button Styles */
+  .testseries_buy_button {
+    background: #fb641b;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+    border: none;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .testseries_buy_button:hover {
+    background-color: #e55b10;
+  }
+  
+  /* Slider Styles */
+  .MuiBox-root {
+    width: 100%;
+    margin: 20px 0;
+  }
+  
+  .MuiSlider-root {
+    color: #1976d2; /* Adjust color as needed */
+  }
+  
+  .MuiSlider-markLabel {
+    font-size: 14px;
+  }
+
+  .tier1_div{
+    margin: 20px 0 0 0;
+  }
+
+  .all_exam_tier2_div{
+    margin: 20px 0 0 0;
+  }
+
+  .content_div h4{
+    padding-left: 12px;
+  }
+
+  .content_div p {
+    padding-left: 12px;
+  }

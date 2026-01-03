@@ -1,0 +1,250 @@
+/* Sidebar.css */
+
+/* h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.filter_section {
+  margin-bottom: 20px;
+}
+
+.filter_section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.sidebarselect {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.sidebar_testseries {
+  width: 250px;
+  background-color: white;
+  color: white;
+  padding: 10px;
+  font-family: sans-serif;
+  border-right: 1px solid #ccc;
+  font-weight: inherit;
+  position: sticky;
+  overflow-y: scroll;
+  background-color: rgb(134, 134, 231);
+  height: 100%;
+}
+
+.sub_list_item {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.nest_sub_list_item {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.side_bar_heading_section:hover {
+  background-color: rgb(100, 100, 100);
+} */
+
+
+
+
+/* h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.filter_section {
+  margin-bottom: 20px;
+}
+
+.filter_section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.sidebarselect {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+} */
+
+/* Sidebar.module.css */
+
+/* .sidebar_testseries {
+  width: 250px;
+  background-color:#4f6ec6;
+  color: #fff;
+  padding: 10px;
+  font-family: sans-serif;
+  border-right: 1px solid #ccc;
+  font-weight: bold;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  top: 112px;
+} */
+
+/* List Items */
+
+/* .sub_list_item {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.5rem;
+  margin: 8px 0 0 0;
+}
+
+.nest_sub_list_item {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 1rem;
+}
+
+.side_bar_heading_section{
+  padding: 0.5rem;
+  transition: background-color 0.3s ease;
+  font-size: 17px;
+  font-weight: lighter;
+  color: #fff;
+}
+
+.side_bar_heading_section li{
+  padding: 0.5rem;
+  transition: background-color 0.3s ease;
+  font-size: 17px;
+  color: #fff;
+  font-weight: lighter;
+}
+
+.side_bar_heading_section li:hover {
+  background-color: rgb(100, 100, 100);
+  border-radius: 4px;
+  color: #fff;
+} */
+
+/* Sub-list Item Styles */
+/* .nest_sub_list_item li {
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+} */
+
+/* .nest_sub_list_item li:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+} */
+
+
+/* ------------- pinnacle logo css -------  */
+
+
+/* .sidebar_testseries {
+  width: 250px;
+  background-color: #4f6ec6;
+  color: #fff;
+  padding: 10px;
+  font-family: sans-serif;
+  border-right: 1px solid #ccc;
+  font-weight: bold;
+  position: fixed;
+  top: 112px;
+  height: 100vh;
+  overflow-y: auto;
+} */
+
+.sidebar_testseries {
+  width: 250px;
+  background-color: #4f6ec6;
+  color: #fff;
+  padding: 10px;
+  font-family: sans-serif;
+  border-right: 1px solid #ccc;
+  font-weight: bold;
+  position: sticky; /* Fix the sidebar */
+  top: 119px; /* Start from the top */
+  left: 0; /* Align to the left */
+  height: 100vh; /* Full viewport height */
+  overflow-y: auto; /* Scroll if content overflows */
+  z-index: 100; /* Keep sidebar on top */
+  /* margin-top: 112px; */
+}
+
+.sub_list_item {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.5rem;
+  margin: 8px 0 0 0;
+}
+
+.nest_sub_list_item {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 1rem;
+}
+
+.side_bar_heading_section {
+  padding: 0.5rem;
+  transition: background-color 0.3s ease;
+  font-size: 17px;
+  font-weight: lighter;
+  color: #fff;
+}
+
+.side_bar_heading_section li {
+  padding: 0.5rem;
+  transition: background-color 0.3s ease;
+  font-size: 17px;
+  color: #fff;
+  font-weight: lighter;
+}
+
+.side_bar_heading_section li:hover {
+  background-color: rgb(100, 100, 100);
+  border-radius: 4px;
+  color: #fff;
+}
+
+.nest_sub_list_item li {
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.nest_sub_list_item li:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+@media only screen and (min-width:768px) and (max-width:820px) {
+  .sidebar_testseries{
+    margin-top: 65px;
+  }
+}
+
+/* @media only screen and (min-width:820px) and (max-width:1180px){
+  .sidebar_testseries{
+    margin-top: 66px;
+  }
+} */

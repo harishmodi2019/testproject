@@ -1,0 +1,168 @@
+.create_paper_h1 {
+  font-size: 21px;
+  margin-bottom: 20px;
+  padding: 0 0 0 6px;
+  text-align: center;
+  color: #787878;
+}
+
+.form_group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.choose_raw {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.choose_type_col{
+  margin: 0 0 0 8px;
+}
+
+.form_group > label {
+  margin-bottom: 5px;
+  padding: 0 0 4px 8px;
+}
+
+.form_group input[type="text"] {
+  width:100%;
+  /* padding:5px; */
+}
+
+.test_subject > select {
+  width: 95%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #cac9c9;
+}
+
+.test_subject {
+  display: flex;
+  gap: 1rem;
+}
+
+.form_group > input, .form_group > select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  box-sizing: border-box;
+  border: 1px solid #cac9c9;
+  outline: none;
+}
+
+.submit_button_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.submit_button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit_button:hover{
+  background-color: #0202fc;
+  color: #fff;
+}
+
+.react-datepicker-wrapper {
+  display: inline-block;
+  padding: 0;
+  border: 0;
+  width: 100%;
+}
+
+.red_button {
+  background-color: red;
+  color: white;
+  height: 35px;
+  width: 30px;
+  border:none;
+  border-radius: 5px;
+}
+
+.red_button:hover {
+  background-color: #f8284b;
+  color: white;
+  height: 35px;
+  width: 30px;
+  border:none;
+}
+
+.plus_btn{
+  background-color: gold;
+}
+.blue_button {
+  background-color: #007bff;
+  color: white;
+  height: 35px;
+  width: 30px;
+  margin: 0px;
+  border:none;
+  border-radius: 5px;
+
+}
+
+.blue_button:hover {
+  background-color: #0202fc;
+  color: white;
+  height: 35px;
+  width: 30px;
+  margin: 0px;
+  border:none;
+}
+
+.form_group {
+  margin-bottom: 6px;
+}
+
+
+.radio_group {
+  display: flex;
+  align-items: center;
+}
+
+.radio_label {
+  margin-right: 5px;
+}
+
+.radio_group > input[type="radio"] {
+  margin-right: 10px;
+}
+
+.live_label{
+  display: flex;
+  margin: 0 0 8px 25px;
+}
+
+.radio_btn{
+  display: flex;
+  margin-top: -28px;
+}
+.choose_lang{
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  min-height: 18px;
+  padding: 0px;
+  position: relative;
+}
+
+
+/* Media Query for Responsive Design */
+@media (max-width: 5px) {
+  .live_label {
+    margin-right: 5px;
+  }
+
+  .radio_btn {
+    margin-top: 0;
+  }
+}

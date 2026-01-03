@@ -1,0 +1,137 @@
+
+/* .fixed_sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 250px; 
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.main_div {
+  margin-left: 250px; 
+} */
+
+/* @media only screen and (max-width: 768px) {
+  .fixed_sidebar {
+    display: none;
+  }
+  .main_div {
+    margin-left: 0px;
+  }
+  .fullscreen {
+    width: 100%;
+  }
+} */
+
+/* 
+.fixed_sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  
+  overflow-y: auto;
+  overflow-x: hidden;
+  transition: width 0.1s; 
+}
+
+.main_div {
+  transition: margin-left 0.1s;
+}
+
+.withSidebar {
+  margin-left: 250px;
+}
+
+
+
+@media only screen and (max-width: 768px) and (min-width: 450px) {
+  .fixed_sidebar {
+    width: 0px;
+  }
+  .main_div {
+    margin-left: 0px;
+  }
+}
+
+@media only screen and (max-width: 450px){
+  .fixed_sidebar {
+    width: 70%;
+    position: absolute; 
+    z-index: 1;
+  }
+  .withSidebar {
+    margin-left: 0px; 
+  }
+  .main_div {
+    margin-left: 0px; 
+  }
+} */
+
+
+/* @media only screen and (max-width: 768px) {
+  .fixed_sidebar {
+    width: 0px; 
+  }
+  .main_div {
+    margin-left: 0px; 
+  }
+} */
+
+
+
+.fixed_sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  /* width: 250px;   */
+  overflow-y: auto;
+  overflow-x: hidden;
+  transition: width 0.1s; /* Add transition for smoother animation */
+  z-index:3;
+}
+
+.main_div {
+  transition: margin-left 0.1s;
+}
+
+.withSidebar {
+  margin-left: 250px; /* Margin when the sidebar is open */
+}
+
+/* Hide sidebar on small screens */
+@media only screen and (max-width: 768px) and (min-width: 550px) {
+  .fixed_sidebar {
+    /* width: 0;  */
+    /* Hide the sidebar */
+  }
+  .main_div {
+    margin-left: 0; /* Reset margin for small screens */
+  }
+  .withSidebar {
+    margin-left: 0; /* Margin when the sidebar is open */
+  }
+}
+
+@media only screen and (max-width: 550px) {
+  /* .fixed_sidebar {
+    width: 250px; 
+    position: absolute;
+    z-index: 1;
+  } */
+
+  .withSidebar {
+    margin-left: 0; /* Margin when the sidebar is open */
+  }
+  .main_div {
+    margin-left: 0; /* Reset margin for small screens */
+    /* display: none; */
+  }
+}
+
+
+
+

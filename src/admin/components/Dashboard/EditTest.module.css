@@ -1,0 +1,108 @@
+.editContainer {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 40%;
+    max-height: 100%; /* Add max-height to control the container height */
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1001;
+    overflow-y: auto;
+  }
+  
+  .closeEdit {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    color: #333;
+  }
+  
+  .editContainer h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    text-align: center;
+    color: #333;
+  }
+  
+  .formGroup {
+    margin-bottom: 15px;
+  }
+  
+  .formGroup label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+  }
+
+  .formGroupbtn {
+    display: flex;
+    margin-bottom: 15px;
+  }
+
+  .formGroupbtn label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+  }
+  
+  .formGroup input,
+  .formGroup select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  .container {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+  }
+  
+  .radioLabel {
+    display: flex;
+    align-items: center;
+    margin-right: 20px; /* Adjust spacing between radio button and label */
+  }
+
+  .bothbtn {
+    text-align: center;
+  }
+  
+  .submitBtn {
+    background: #3085d6;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+  }
+  
+  .submitBtn:hover {
+    background: #2c79c3;
+  }
+  
+  .cancelBtn {
+    background: #d33;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+  }
+  
+  .cancelBtn:hover {
+    background: #c12d2d;
+  }
+  

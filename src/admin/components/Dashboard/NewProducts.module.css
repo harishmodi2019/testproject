@@ -1,0 +1,55 @@
+.new_pro_main_div{
+    background: white;
+    min-height: auto !important;
+    width: 95%;
+    padding-bottom: 40px;
+}
+.prod_heading{
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-left: 40px;
+}
+.form_editor{
+    background: white;
+    width: 90%;
+    margin-left: 35px;
+    margin-top: 20px;
+}
+
+.label_tag{
+    display: flex;
+    margin: 0 0 8px 8px;
+    color: rgb(29, 28, 28);
+    font-weight: bold;
+}
+.form_control{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.batch_div{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.long_des_heading{
+    display: flex;
+    margin: 0 0 8px 4px;
+}
+.active_label{
+    padding: 8px 28px 8px 12px;
+}
+.active_int{
+    margin: 8px;
+}
+
+.publish_btn{
+    background: #02549D;
+    color: white;
+    border: none;
+    padding: 8px 44px;
+    text-transform: uppercase;
+}

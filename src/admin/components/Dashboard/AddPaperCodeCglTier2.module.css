@@ -1,0 +1,248 @@
+/* .create_papercodetier2_h1{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color:#787878;
+}
+
+.content_wrapper{
+    background: white;
+}
+.row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+.form_group{
+    padding-bottom: 18px;
+}
+.control_form{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.section_list{
+    width: 404px;
+    padding: 10px;
+}
+.language_type{
+    width: 50%;
+}
+.section_btn{
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.radio_btn{
+    display: flex;
+    margin-top: -28px;
+}
+.submit_btn_div{
+    padding: 14px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+.submit_btn {
+    background-color: #02549D;
+    color: white;
+    padding: 7px 44px;
+    border: none;
+    font-size: 14px;
+    margin-top: 38px;
+    text-transform: uppercase;
+}
+.main_footer{
+    background: gray;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: 14px;
+    padding: 18px 22px 18px 0px;
+}
+
+.plus_min_btn_asd{
+    background-color: #007bff;
+    color: #fff;
+    height: 30px;
+    margin-top: 12px;
+    border: none;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 0 0 0;
+}
+
+.minus_min_btn_asd{
+    background-color: red;
+    color: #fff;
+    height: 30px;
+    margin-top: 12px;
+    border: none;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 8px 0 0 0;
+}
+
+.sub_btn_div{
+    display: flex;
+    text-align: center;
+    justify-content: center;  
+}
+
+.submit_btn{
+    width: 200px;
+    background-color: #02549D;
+    border: none;
+    color: #fff;
+}
+
+.form_group > select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    border: 1px solid #cac9c9;
+    outline: none;
+}
+
+.choose_lang_div > select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    border: 1px solid #cac9c9;
+    outline: none; 
+}
+
+.type_status > select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    border: 1px solid #cac9c9;
+    outline: none; 
+} */
+
+.create_paper_tier2_h1 {
+    font-size: 21px;
+    margin-bottom: 20px;
+    padding: 0 0 0 6px;
+    text-align: center;
+    color: #787878;
+}
+
+.form_group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+
+.form_group1 {
+    width: 100%;
+}
+
+  .choose_raw {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .choose_type_col{
+    margin: 0 0 0 8px;
+  }
+  
+  .form_group > label {
+    margin-bottom: 5px;
+    padding: 0 0 4px 8px;
+  }
+
+  .radio_btn {
+    display: flex;
+    align-items: center;
+    margin-top: -28px;
+  }
+
+.selectClass {
+        min-width:200px;
+        width: 100%; /*Make the select element full width */
+        max-width: 36%; /*Ensure it doesn't extend beyond its container */
+        padding: 5px; /* Adjust padding as needed */
+        margin-right: 10px; /* Add margin for spacing */
+        margin: 4px 8px 0 0;
+}
+
+/* ---- Modified Css ---------  */
+.exam_mode_label{
+    display: flex;
+    font-size: 14px;
+}
+
+
+.option1{
+    font-size: 13px;
+}
+.paper_code_label{
+    font-size: 15px;
+}
+.paper_title_label{
+    font-size: 15px;
+}
+.total_ques_label{
+    font-size: 15px;
+}
+.total_marks_label{
+    font-size: 15px;
+}
+.total_marks_label{
+    font-size: 15px;
+}
+.choose_lang_label{
+    font-size: 15px;
+}
+.choose_type_col{
+    font-size: 15px;
+    color: black;
+}
+
+.live_label{
+    display: flex;
+    margin: 0 0 8px 25px;
+}
+
+.select_form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 10px; /* Add space between rows */
+  }
+
+  .sub_button {
+   text-align: center;
+  }
+
+  /* Media Query for Responsive Design */
+  @media (max-width: 768px) {
+    .selectClass {
+      flex: 1 0 100%; /* Take up full width */
+      margin-right: 0; /* Remove right margin */
+      margin-bottom: 5px; /* Adjust spacing */
+    }
+  
+    .inputClass {
+      flex: 1 0 100%; /* Take up full width */
+      margin-right: 0; /* Remove right margin */
+      margin-bottom: 5px; /* Adjust spacing */
+    }
+}
+

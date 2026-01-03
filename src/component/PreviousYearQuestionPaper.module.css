@@ -1,0 +1,143 @@
+.heading_section {
+    text-align: center;
+    border: 0.5px solid #cecece;
+    margin-bottom: 50px;
+    padding: 20px;
+  }
+  
+.heading1_section {
+    border: 0.5px solid #cecece;
+     display: flex;
+     padding: 20px;
+  }
+  
+.heading1_section h5 {
+    margin: 10px 0;
+  }
+
+.heading1_section > button {
+    margin-left: auto;
+  }
+  
+.testseries_buy_button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #8293E5;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  
+.testseries_buy_button:hover {
+    background-color: #0056b3;
+  }
+
+.body_heading_section > h4 {
+  justify-content: center;
+  text-align: center;
+  margin-top: 50px;
+}
+  
+.test_pass_card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+  }
+  
+.badge1 {
+    background-color: #27ae60;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 14px;
+    width: 60px;
+  }
+  
+.content {
+    flex: 1;
+  }
+
+.first_line {
+  display: flex;
+}
+
+.first_line > button {
+  margin-left: auto;
+}
+  
+.content h4 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+.date {
+    color: #888;
+    margin-bottom: 10px;
+  }
+  
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  
+.rank, .marks {
+    font-size: 14px;
+    color: #555;
+  }
+  
+.actions {
+    display: flex;
+    gap: 10px;
+  }
+
+
+.btn {
+    background-color: white;
+    color: #3498db;
+    border: 2px solid #3498db;
+    border-radius: 5px;
+    width: 200px;
+  }
+
+.btn:hover {
+    background-color: #3498db;
+    color: white;
+    border-radius: 5px;
+  }
+
+.heading2_section > h2 {
+    text-align: center;
+    margin-top: 50px;
+  }
+
+.badge {
+    background-color: #fbbd52;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 50px;
+  }
+
+.details {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    color: #555;
+  }
+  
+.users {
+    font-size: 14px;
+    color: #555;
+  }
+  

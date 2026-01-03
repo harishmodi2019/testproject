@@ -1,0 +1,84 @@
+/* AddProduct.css */
+
+/* Center the form */
+/* form {
+  background-color: #fff;
+  margin: 0 auto;
+} */ 
+
+.add_product {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color:#787878;
+}
+
+.addproductform-group {
+  margin-bottom: 15px;
+}
+
+.addproductql-toolbar.addproductql-snow + .addproductql-container.addproductql-snow{
+  height: 500px;
+}
+
+.form_group > label {
+  /* font-weight: bold; */
+  margin-bottom: 5px;
+}
+
+.addproductinput,
+.addproducttextarea {
+  width: 100%;
+  padding: 8px 0px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+  padding-left:8px;
+}
+
+/* Style ReactQuill editor */
+.addproductreact-quill {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.add_product_btn {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.add_product_component{
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.add_product_component:hover {
+  background-color: #0056b3;
+}
+
+
+/* Add styles for MathQuillEditor */
+.addproductMathQuill-Editor {
+  width: 100%;
+  min-height: 200px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+/* Add additional styling as needed */
+
+/* Additional styling as needed */

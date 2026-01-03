@@ -1,0 +1,214 @@
+/* Container styling */
+.container {
+    padding: 20px;
+    /* max-width: 1000px; */
+    margin: 0 auto;
+  }
+  
+  .title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .searchContainer {
+    display: flex;
+    align-items: center;
+    gap: 72%;
+  }
+
+  /* Search input styling */
+  .searchInput {
+    margin-bottom: 5px;
+    padding: 4px;
+    /* width: 100%; */
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  .addbutton {
+    /* padding: 4px 8px; */
+    margin-bottom: 5px;
+    padding: 4px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  /* Table styling */
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .table th, .table td {
+    border: 1px solid #ddd;
+    /* padding: 10px; */
+    text-align: left;
+  }
+  
+  .table th {
+    background-color: #f2f2f2;
+  }
+  
+  .tableRow:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  .linktext {
+   text-decoration: none;
+  }
+  
+  /* Pagination styling */
+  .pagination {
+    list-style-type: none;
+    display: flex;
+    padding: 0;
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .pageItem {
+    margin: 5px;
+  }
+  
+  .pageLink {
+    padding: 2px 3px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .pageLink:hover {
+    background-color: #f2f2f2;
+  }
+  
+  .pagination {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+  }
+  
+  .pageItem {
+    margin: 0 5px;
+  }
+  
+  .pageLink {
+    padding: 4px 8px;
+    text-decoration: none;
+    color: #007bff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #fff;
+  }
+  
+  .pageLink:hover {
+    background-color: #f2f2f2;
+  }
+  
+  .pageLink:disabled {
+    color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+  }
+
+
+  /* Overlay modal styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7); /* Dark background with transparency */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+   width: 40%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.buttonGroup {
+  display: flex;
+  /* justify-content: flex-end; */
+  gap: 24rem;
+}
+
+.saveButton {
+  background-color: #28a745;
+  color: white;
+  padding: 0.5rem 1.6rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  position: absolute;
+  margin-left: 28%;
+}
+
+.cancelButton {
+  background-color: #dc3545;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.closeButton {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  font-weight: bold;
+  position: absolute;
+  margin-left: 34%;
+  /* top: 10px; */
+  /* right: 100%; */
+  cursor: pointer;
+  color:rgba(0, 0, 0, 0.5);
+}
+
+.closeButton:hover {
+  /* color: red; */
+  color: black;
+}
+
+.slectfield {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

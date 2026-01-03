@@ -1,0 +1,133 @@
+.sidebar {
+    width: 250px;
+    background-color: #007bff; /* Blue color */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    max-height: fit-content;
+  }
+  
+  .logo {
+    padding: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .nav {  
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .nav_item {
+    margin-bottom: 10px;
+  }
+  
+  .nav_link {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    transition: background-color 0.3s ease;
+    width: 100%;
+  }
+  
+  .nav_link:hover {
+    background-color: black; /* Darker blue color on hover */
+  }
+  
+  /* .active {
+    background-color: #0056b3; /* Darker blue color */
+  /* } */
+
+  .open .sub_nav {
+    display: block;
+    margin-left: 16px;
+  }
+  
+  .sub_nav {
+    /* display: none; */
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    margin-top: 5px;
+  }
+
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .sidebar li {
+    display: flex;
+    align-items: flex-start;
+    /* padding: 10px; */
+    flex-direction: column;
+  }
+  
+  .sidebar li .carrot_icon {
+    margin-left: 10px;
+    float: right;
+  }
+  
+  .sidebar li .list_icon {
+    margin-right: 10px;
+    font-size: 0.9rem; /* Adjust the icon size */
+    /* List icon styling */
+  }
+  
+  .sub_nav_item {
+    margin-bottom: 2px;
+  }
+  
+  .sub_nav_link {
+    display: block;
+    padding: 5px 20px;
+    text-decoration: none;
+    color: white;
+    transition: background-color 0.3s ease;
+  }
+  
+  .sub_nav_link:hover {
+    background-color: #0056b3; /* Darker blue color */
+  }
+  
+  /* Style for active sub-nav link */
+  .sub_nav_link.active {
+    background-color: #0056b3; /* Darker blue color */
+  }
+
+  .fa_caret_up {
+    margin-top: 7px;
+  }
+
+  .fa_caret_down {
+      margin-top: 4px;
+  }
+
+
+
+  .closeButton {
+    margin-left: auto; /* Push the button to the right */
+    border: none; /* Remove border */
+    cursor: pointer; /* Show pointer cursor on hover */
+    position: absolute; 
+    right: 10px;
+    top: 15px;
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 1.5rem;
+  }
+
+  .closeButton:hover {
+    /* background-color:red; */
+    color:red;
+  }
+
+  @media only screen and (min-width: 768px) {
+    .closeButton{
+      display: none;
+    }
+  }

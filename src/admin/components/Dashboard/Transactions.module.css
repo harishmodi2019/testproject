@@ -1,0 +1,82 @@
+/* Transactions.css */
+
+/* .transaction_container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 6px;
+  } */
+
+.transaction_container h1{
+    font-size: 24px;
+    text-align: center;
+}
+  
+  .transaction_table {
+    width: 100%;
+    border-collapse: collapse;
+    /* margin-top: 20px; */
+  }
+  
+  .transaction_table th,
+  .transaction_table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+  }
+
+  .transaction_table .dateColumn {
+    width: 140px; /* Adjust width as needed */
+    white-space: nowrap; /* Prevents text from wrapping */
+    overflow: hidden;
+    text-overflow: ellipsis; /* Shows "..." for overflowed text */
+  }
+  
+  .transaction_table th {
+    background-color: #f2f2f2;
+  }
+
+  .controlContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+  }
+
+  /* .searchContainer {
+    flex: 1; /* Allows it to take up available space on the left */
+  /* } */ 
+
+  .entriesControl {
+    display: flex;
+    align-items: center; /* Vertically aligns label and select */
+    margin-left: 16px; /* Optional: adds some space between search and entries control */
+  }
+
+  /* .entriesControl label{
+    padding: 8px;
+  } */
+
+  .pagination {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    justify-content: center;
+    color: blue;
+  }
+  
+  .pagination li {
+    margin: 0 5px;
+    cursor: pointer;
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+
+  .pagination li.active {
+    background-color: #007bff; /* Blue background for active page */
+    color: white; /* White text color */
+    border: none;
+    font-weight: bold; /* Optional: make text bold */
+  }
+  

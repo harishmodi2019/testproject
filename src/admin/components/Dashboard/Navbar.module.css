@@ -1,0 +1,68 @@
+.header {
+    position: sticky;
+    top: 0;
+    bottom: 0;
+    height: 60px;
+    background-color: #007bff; /* Blue color */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    /* z-index: 999; */
+    z-index: 9;
+  }
+  
+  .search-bar input {
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .search-bar button {
+    background-color: #0056b3; /* Darker blue color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-left: 10px;
+    cursor: pointer;
+  }
+  
+  .user-profile {
+    display: flex;
+    align-items: center;
+  }
+  
+  .user-profile img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .user-profile button {
+    background-color: #0056b3; /* Darker blue color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+
+  .toggleButton {
+    border: none;
+    color:white;
+    /* background-color: blue; */
+    background-color: transparent;
+    height: 40px;
+    width: 40px;
+    font-size: 1.50rem;
+  }
+
+  .toggleButton:hover { 
+    background-color: #00ff00;
+    height: 40px;
+    width: 40px;
+    border-radius: 5px;
+  }

@@ -1,0 +1,376 @@
+/* Footer.css */
+
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 20px 0 0 0;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s ease-in-out;
+}
+
+.footer-links a:hover {
+  color: #f39c12;
+}
+
+.container {
+  /* background-color: rgb(248, 248, 248); */
+  height: 100%;
+}
+
+.footer_individual_section {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  place-items: center;
+  gap: 1rem;
+  height: 100%;
+  margin: 10px;
+}
+.footer_individual_section h4 {
+  font-size: 17px;
+  color: #333;
+}
+
+.footer_individual_section p {
+  font-size: 13px;
+  color: #333;
+}
+/* Apply additional styles to the footer and footer links */
+
+/* Apply additional styles as needed */
+
+.image_sub_section {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 5rem;
+}
+
+.footer_heading_imp {
+  font-size: 15px;
+  font-variant: all-petite-caps;
+  cursor: pointer;
+  color: wheat;
+}
+
+.footerColumns {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.footerColumn p {
+  font-size: 15px;
+  font-variant: all-petite-caps;
+  cursor: pointer;
+  margin-bottom: 5px;
+}
+
+.heading_h3 {
+  font-size: 18px;
+  color: wheat;
+}
+
+.individual_div {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  justify-content: left;
+  align-items: center;
+  margin-left: 55px;
+  padding: 0 0 10px 0;
+}
+
+.individual_div svg {
+  height: 14px;
+}
+
+.individual_div a {
+  font-size: 14px;
+  color: aliceblue;
+  font-variant: all-petite-caps;
+}
+
+.individual_div a:hover {
+  color: #f39c12;
+}
+
+.footerCopyright {
+  font-size: 15px;
+  color: whitesmoke;
+  margin-top: 58px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  background-color: black;
+}
+
+.career_div{
+  display: flex;
+  flex-direction: row;
+  margin: 0 0 0 30px;
+}
+
+.career_div img{
+  height: 13px;
+  width: 15px;
+  margin: 4px 6px 0 0;
+}
+
+.career_div a{
+  font-size: 13px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.ssc_a_tag a{
+  font-size: 14px;
+  color: aliceblue;
+  font-feature-settings: "pcap", "c2pc";
+  font-variant: all-petite-caps;
+}
+
+.ssc_a_tag a:hover{
+  color: #f39c12;
+  /* text-decoration:underline; */
+}
+
+.railway_a_tag a{
+  font-size: 14px;
+  color: aliceblue;
+  font-feature-settings: "pcap", "c2pc";
+  font-variant: all-petite-caps;
+}
+
+.railway_a_tag a:hover{
+  color: #f39c12;
+}
+
+.delhi_police_a_tag a{
+  font-size: 14px;
+  color: aliceblue;
+  font-feature-settings: "pcap", "c2pc";
+  font-variant: all-petite-caps;
+}
+
+.ssc_cpo_linkI{
+  text-decoration: none;
+}
+
+.ssc_cpo_tierII{
+  text-decoration: none;
+}
+
+.ssc_cgl_I{
+  text-decoration: none;
+}
+
+.ssc_cgl_II{
+  text-decoration: none;
+}
+
+.ssc_link{
+  text-decoration: none;
+}
+
+.railway_link{
+  text-decoration: none;
+  font-size: 14px;
+  color: aliceblue;
+  font-feature-settings: "pcap", "c2pc";
+  font-variant: all-petite-caps;
+}
+
+.railway_link :hover{
+  color: #f39c12;
+}
+
+.aTag{
+  text-decoration: none;
+}
+
+.a_tag{
+  text-decoration: none;
+}
+
+
+/* *********** Started media query************ */
+
+
+/* Media query for screen sizes between 360px and 768px */
+@media only screen and (min-width: 360px) and (max-width: 768px) {
+  .footer {
+    padding: 15px;
+    text-align: center;
+  }
+
+  .footerColumns {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .footerColumn {
+    margin-bottom: 20px;
+  }
+
+  .footerColumn p,
+  .footerColumn a,
+  .footerColumn h3 {
+    font-size: 14px; /* Adjust text size for smaller screens */
+  }
+
+  .individual_div {
+    display: block;
+    margin-left: 0px;    
+  }
+
+  .career_div {
+    margin: 10px auto; /* Center the career section */
+    justify-content: center;
+  }
+
+  .career_div p {
+    font-size: 12px; /* Adjust text size for smaller screens */
+  }
+
+  .footerCopyright {
+    margin-top: 30px;
+    font-size: 12px; /* Smaller font size */
+  }
+
+  .footerColumn img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media only screen and (min-width: 210px) and (max-width: 360px) {
+  .footer {
+    padding: 15px;
+    text-align: center;
+  }
+
+  .footerColumns {
+    display: grid;
+    grid-template-columns: 1fr; /* Make each footer column take full width */
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .footerColumn {
+    margin-bottom: 20px;
+  }
+
+  .footerColumn p,
+  .footerColumn a,
+  .footerColumn h3 {
+    font-size: 14px; /* Adjust text size for smaller screens */
+  }
+
+  .individual_div {
+    display: block;
+    margin-left: 0px;    
+  }
+
+  .career_div {
+    margin: 10px auto; /* Center the career section */
+    justify-content: center;
+  }
+
+  .career_div p {
+    font-size: 12px; /* Adjust text size for smaller screens */
+  }
+
+  .footerCopyright {
+    margin-top: 30px;
+    font-size: 12px; /* Smaller font size */
+  }
+
+  .footerColumn img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media only screen and (min-width:768px) and (max-width:1024px){
+  .footer {
+    padding: 15px;
+    text-align: center;
+  }
+
+  .footerColumns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .footerColumn {
+    margin-bottom: 20px;
+  }
+
+  .footerColumn p,
+  .footerColumn a,
+  .footerColumn h3 {
+    font-size: 14px; /* Adjust text size for smaller screens */
+  }
+
+  .individual_div {
+    display: block;
+    margin-left: 0px;    
+  }
+
+  .career_div {
+    margin: 10px auto; /* Center the career section */
+    justify-content: center;
+  }
+
+  .career_div p {
+    font-size: 12px; /* Adjust text size for smaller screens */
+  }
+
+  .footerCopyright {
+    margin-top: 30px;
+    font-size: 12px; /* Smaller font size */
+  }
+
+  .footerColumn img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+
+@media only screen and (min-width:998px) and (max-width:1140px) {
+  .footer{
+    /* border: 1px solid red; */
+    width: 100%;
+  }
+  .footerColumns{
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width:768px) and (max-width:998px) {
+  .footer{
+    /* border: 1px solid #f39c12; */
+    width: 100%;
+  }
+}
+

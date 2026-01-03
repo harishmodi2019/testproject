@@ -1,0 +1,66 @@
+.container {
+  padding: 1.5rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.button_link, .button_books {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-block;
+  margin: 5px 5px;
+  text-align: center;
+}
+
+.button_link a, .button_books a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.message {
+  font-size: 16px;
+  color: gray;
+}
+
+.table {
+  width: 100%;
+  margin-top: 5px;
+}
+
+.productTitle {
+  cursor: pointer;
+  color: blue;
+}
+.main_content{
+  margin-bottom: 10rem;
+}
+
+/* Responsive adjustments for small screens */
+@media (max-width: 768px) {
+.button_link, .button_books {
+  padding: 4px 8px;
+  font-size: 14px;
+  width: 100%; /* Full width buttons for smaller screens */
+}
+}
+
+@media (max-width: 480px) {
+.button_link, .button_books {
+  padding: 3px 6px;
+  font-size: 12px;
+}
+}
+  
+  

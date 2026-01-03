@@ -1,0 +1,19 @@
+.ContactUs_div {
+    margin-top: 2rem;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.ContactUs_div h2{
+    font-size: 25px;
+    font-weight: bold;
+    line-height: 3rem;     
+    margin: 10px;   
+}
+
+/* .ContactUs_div p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */

@@ -1,0 +1,198 @@
+.no_scroll {
+  overflow: hidden;
+  height: 100%; /* Ensure the body height is fixed */
+}
+
+/* .backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 10;
+  background: rgba(105, 105, 105, 0.75);
+} */
+.backdrop {
+  position: fixed; /* Ensure the backdrop covers the entire viewport */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 100; /* Ensure it is above other content */
+}
+
+.modal {
+  position: fixed; /* Ensure the modal is fixed in the center */
+  top: 54%;
+  left: 55%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 1rem;
+  z-index: 101; /* Ensure it is above the backdrop */
+  max-height: 90vh;
+  overflow-y: auto;
+  width: 55%;
+}
+
+/* .modal {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 2vh;
+  background-color: #fff;
+  left: 30%;
+  z-index: 100;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 8px;
+  gap: 20px;
+  overflow-y: auto;
+  width: 60%;
+  padding: 20px;
+} */
+
+.close{
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  font-size: 25px;
+  border:none;
+  background: none;
+}
+
+.type_of_test_series {
+  display: flex;
+  flex-direction: row;
+  gap: 45px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.subsection_of_overlay_model {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+}
+
+.subinput {
+  width: 300px !important ;
+  /* flex-grow: 1; */
+}
+
+.inputSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkboxsection {
+  display: flex;
+  flex-direction: row;
+  width: 10%;
+  align-items: center;
+  gap: 10px;
+}
+
+.close_the_radio_button {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.basicLabel {
+  /* margin-top: 15px; */
+  margin-top: 0;
+  font-size: 14px;
+}
+
+/* .actionButton {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+} */
+
+.section_of_close_button {
+  display: flex;
+  text-align: center;
+  /* align-self: flex-start; */
+}
+
+.backdropPartSecond {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 1000;
+  background: rgba(29, 28, 28, 0.75);
+}
+
+.userCanFindPurpose {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  list-style: none;
+  border-bottom: 1px solid rgb(228, 228, 228);
+}
+
+.labelForUser {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.userCanEitherCancel {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.variousRoleOfUser {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 50vh;
+}
+
+.userCanOverSee {
+  height: 6vh;
+  border-radius: 3px;
+  margin-top: 2px;
+  border: 1px solid rgb(211, 208, 208);
+  cursor: pointer;
+}
+/* .userCanEitherSelectOrCancel {
+  display: flex;
+  gap: 20px;
+  align-self: flex-end;
+} */
+
+.ownerCanSearchEmployeeName {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.btns{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: right;
+  /* align-self: flex-end; */
+}
+
+.can_btn{
+ background-color: red;
+ color: white;
+}
+
+.save_btn{
+  background-color: green;
+  color: white;
+  width: 90px;
+}
+
+.action_perform_button {
+  background: red;
+  color: white;
+}
+

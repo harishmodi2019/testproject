@@ -1,0 +1,194 @@
+.container {
+  width: 21rem;
+  height: auto;
+  box-shadow: 1px 1px 1px 1px (0, 0, 0, 0.5);
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.full_card_div{
+  border: 0.2px solid lightsteelblue;
+  border-radius: 8px;
+  width: 22rem;
+  height: 24rem;
+}
+
+.heading_section {
+  background-color: lightsteelblue;
+  height: 4.5rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  border-radius: 8px 8px 0px 0px;
+}
+
+.describe_category {
+  width: 100%;
+  font-size: 17px;
+  color: #000;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.card_description_section {
+  gap: 2rem;
+  flex-direction: column;
+}
+
+.card_description_section h5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  margin: 8px 16px 8px 0px;
+  color: #000;
+}
+
+.basic_list_item {
+  font-size: 14px;
+  flex-direction: column;
+  display: inline-flex;
+  gap: 8px;
+  list-style: none;
+  color: rgb(68, 68, 68);
+}
+.basic_list_item img{
+  height: 11px;
+  width: 11px;
+  margin: 4px 0 0 0;
+}
+
+.card_price_p {
+  text-decoration: line-through;
+  font-size: 15px;
+}
+
+/* .basic_list_item li {
+  font-size: 13px;
+  color: #000;  
+} */
+
+/* .individual_list_item {
+  display: inline-flex;
+  color: rgb(104, 103, 103);
+} */
+
+/* .card_footer_section {
+  background-color: #AAC9FF;
+  color: white;
+} */
+
+/* ------------- button css ----------  */
+
+.card_btn_div {
+  margin: 0px 0px 10px 32px;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+}
+
+.buy_now_section {
+  background-color:#80848fff;
+  border: none;
+  width: 100px;
+  height: 37px;
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+  padding: 7px;
+  border-radius: 20px;
+}
+
+/* .buy_now_section:hover {
+  background-color: #73d5e2ff;
+  color: #fff;
+} */
+
+.show_more_btn {
+  background-color: lightsteelblue;
+  color: #000;
+  border: none;
+  font-size: 16px;
+  width: 100px;
+  height: 37px;
+  right: 0;
+  cursor: pointer;
+  padding: 7px;
+  border-radius: 20px;
+}
+
+.show_more_btn:hover {
+  background: #56b9c6ff;
+  color: #fff;
+}
+
+.price_sub_section {
+  display: flex;
+  margin-left: 3rem;
+  flex-direction: row;
+  gap: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.strike_through_section {
+  text-decoration: line-through;
+  color: black;
+}
+
+.footer_sub_section {
+  font-size: 15.5px;
+  color: #388e3c;
+  cursor: pointer;
+  text-align: center;
+  display: flex;
+  gap: 20px;
+  padding: 0 0 0 40px;
+}
+
+.purchased_text {
+  position: relative;
+  top: -2px;
+  background-color: orangered;
+  color: white;
+  font-size: 1.2rem;
+  width: 7rem;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+
+/* ************ Started media query************ */
+
+@media only screen and (min-width:320px) and (max-width:900px){
+  .full_card_div{
+    height: auto;
+  }
+}
+
+@media only screen and (min-width:360px) and (max-width: 768px){
+  .container{
+    display: flex;
+    flex-direction: column;
+    width: auto;
+  }
+  .full_card_div{
+    width: auto;
+  }
+
+}
+
+@media only screen and (min-width:210px) and (max-width: 360px){
+  .container{
+    display: flex;
+    flex-direction: column;
+    width: auto;
+  }
+  
+  .full_card_div{
+    width: auto;
+  }
+
+}

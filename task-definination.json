@@ -1,0 +1,29 @@
+{
+  "family": "test-portal-task",
+  "containerDefinitions": [
+    {
+      "name": "test-portal-container",
+      "image": "778213421405.dkr.ecr.ap-south-1.amazonaws.com/test-portal-test-project:latest",
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 80,
+          "hostPort": 8080
+        }
+      ],
+      "memory": 512,
+      "cpu": 256,
+      "environment": [
+        {
+          "name": "ENVIRONMENT",
+          "value": "production"
+        }
+      ]
+    }
+  ],
+  "requiresCompatibilities": ["FARGATE"],
+  "networkMode": "awsvpc",
+  "cpu": "256",
+  "memory": "512",
+  "executionRoleArn": "arn:aws:iam::778213421405:role/ecsTaskExecutionRole"
+}

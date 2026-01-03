@@ -1,0 +1,1488 @@
+.container_fluid {
+  display: grid;
+  grid-template-rows: auto auto;
+  width: 100%;
+}
+
+.navbar_header_div {
+  display: grid;
+  grid-template-rows: auto auto;
+  width: 100%;
+}
+
+.main_row {
+  display: grid;
+  height: 122px;
+  grid-template-columns: 1fr 3.5fr 1fr;
+  grid-template-rows: 2fr 1fr;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  background-color: #4f6ec6;
+  position: fixed;
+  z-index: 999;
+}
+
+.first_row {
+  background-color: #4f6ec6;
+}
+
+.menu_item {
+  border: 1px solid magenta;
+}
+
+.second_row {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  background-color: #4f6ec6;
+  color: #fff;
+  grid-row: 2/3;
+  grid-column: 1/4;
+}
+
+.gmail_image_section{
+  height: 18px;
+  width: 15px;
+  margin-top: 3px;
+}
+
+.gmail_p_tag{
+  color: white;
+  margin-left: 5px;
+  text-decoration: none;
+  font-size: inherit; 
+}
+
+.heading_logo_div {
+  grid-column: 1/2;
+  grid-row: 1/2;
+  cursor: pointer;
+}
+
+.heading_logo_div img {
+  width: 78%;
+  cursor: pointer;
+}
+
+.search_bar_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.search_input {
+  grid-column: 2/3;
+  grid-row: 1/2;
+}
+
+.search_input_input {
+  width: 100%;
+  padding: 5px;
+}
+
+.searchicon_home {
+  padding-left: 10px;
+}
+
+.search_input {
+  border-radius: 8px;
+  background: #fff;
+  width: 55%;
+  height: 54%;
+  display: flex;
+  border-top-left-radius: 0.4rem;
+  border-bottom-right-radius: 0rem;
+  border-top-right-radius: 0rem;
+  border-bottom-left-radius: 0.4rem;
+  box-shadow: 0 2px 4px rgb(90, 88, 88);
+}
+
+.searchicon_home {
+  background-color: #008b8b;
+  width: 46px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  cursor: pointer;
+}
+
+.search_input_input {
+  border: none;
+  outline: none;
+  margin-left: 10px;
+  font-size: 16px;
+  flex: 1;
+}
+
+.nav img {
+  width: 80%;
+  margin-top: 4%;
+  cursor: pointer;
+}
+
+.all_icon_div {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.heading_logo_div a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.para_p,
+.books_div,
+.videos_div,
+.eBooks_div,
+.all_icon_div {
+  list-style: none;
+}
+
+.test_pass_button,
+.book_link,
+.video_link,
+.eBook_link {
+  text-decoration: none;
+  color: inherit;
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  gap: 6px;
+}
+
+.test_pass_button svg {
+  margin-top: 4px;
+}
+
+.latterIcon {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.none_video {
+  color: #fff;
+  font-size: 16px;
+  list-style: none;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.none_video svg {
+  height: 13px;
+  width: 13px;
+}
+
+.catalogue_li {
+  list-style: none;
+  font-weight: 500;
+}
+
+.test_pass_li {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.blog_li {
+  font-size: 16px;
+  list-style: none;
+  font-weight: 500;
+}
+
+.icon_user {
+  position: relative;
+  display: inline-block;
+  color: #fff;
+}
+
+.user_menu {
+  display: none;
+  position: absolute;
+  top: 115%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.icon_user:hover .user_menu,
+.icon_user:active .user_menu {
+  display: block;
+  margin-right: 194px;
+}
+
+.latterIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  color: white;
+  background-color: #953595;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: lighter;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  font-family: system-ui;
+}
+
+.header4 {
+  top: 0;
+  left: 0;
+  height: 6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4f6ec6;
+  padding: 0 1rem;
+  width: 100%;
+  z-index: 10;
+  position: fixed;
+}
+.Headercontainer1 {
+  width: 100%;
+  display: inline-block;
+  height: 4rem;
+}
+
+.header4 h6 {
+  color: white;
+  margin: 0;
+  margin-top: 5px;
+}
+.headerimage img {
+  box-shadow: 0 2px 4px rgb(90, 88, 88);
+}
+
+.headerimage {
+  height: 100%;
+  margin-left: 2%;
+  width: 20%;
+  padding-top: 2.5%;
+  text-decoration: none;
+  font-style: none;
+}
+
+.socialicons {
+  height: 70%;
+  width: 40%;
+  display: flex;
+  /* justify-content: end; */
+  justify-content: flex-end;
+  align-items: center;
+}
+.teleicon img {
+  height: -webkit-fill-available;
+}
+
+.teleicon {
+  height: 70%;
+  margin-right: 3%;
+}
+
+.hamburger_icon {
+  display: none;
+  cursor: pointer;
+  color: white;
+  font-size: 17px;
+}
+/* Container for the search bar */
+.container11 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Input wrapper for styling and positioning */
+.input-wrap-5 {
+  position: relative;
+  width: 100%;
+}
+
+/* Input field styles */
+#product-search-5 {
+  width: 100%;
+  padding: 10px 50px 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease-in-out;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#product-search-5:focus {
+  border-color: #008b8b;
+  background-color: #f9f9f9;
+}
+
+/* Search and microphone icons */
+.searchicon-home {
+  position: absolute;
+  top: 50%;
+  right: 40px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.mic-icon {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.mic-icon.listening {
+  color: red;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Suggestions dropdown */
+.suggestions-dropdown {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  max-height: 200px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+/* Individual suggestion item */
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.suggestion-item:hover {
+  background-color: #f2f2f2;
+}
+
+/* Suggestion image */
+.suggestion-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+  margin-right: 10px;
+  object-fit: cover;
+}
+
+/* Suggestion content wrapper */
+.suggestion-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.suggestion-title {
+  font-weight: bold;
+  color: #333;
+}
+
+.suggestion-type {
+  font-size: 12px;
+  color: #777;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .container11 {
+    max-width: 100%;
+  }
+
+  #product-search-5 {
+    padding: 8px 40px 8px 10px;
+    font-size: 14px;
+  }
+
+  .searchicon-home {
+    right: 30px;
+  }
+
+  .mic-icon {
+    right: 5px;
+  }
+}
+
+
+/* .showMenu {
+  display: block !important;
+} */
+
+/* *************** Started media query ******************* */
+
+/* @media only screen and (min-width:360px) and (max-width:768px) {
+  .main_row {
+    display: grid;    
+    grid-template-columns: 1fr 2fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    padding: 8px;
+    gap: 0;
+  }
+
+  .heading_logo_div {
+    grid-row: 1/2;
+    grid-column: 1/3;
+    cursor: pointer;
+  }
+
+  .heading_logo_div a{
+    display: inline-block;
+  }
+
+  .heading_logo_div img{
+    width: 100%;
+    height: 32px;
+  }
+
+  .search_bar_div{
+    display: inline-block;
+    grid-row: 2/3;
+    grid-column: 1/4;
+  }
+
+  .search_input {
+    grid-row: 2;
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home{
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav{
+    grid-column: 4/6;
+    grid-row: 1/2;
+  }
+
+  .nav img{
+    width: 100%;
+    margin-top: 4%;
+  }
+
+  .second_row {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 56px;
+    right: -121px;
+    padding-left: 8px;
+  }
+
+  .hamburger_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-row: 2/3;
+    grid-column: 5/6;
+  }
+
+  .second_row.showMenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .user_menu {
+    margin-right: 0;
+  }
+
+.test_pass_button,
+.book_link,
+.video_link,
+.eBook_link{
+  font-size: 14px;
+}
+
+.none_video{
+  font-size: 14px;
+}
+
+.blog_li{
+  font-size: 14px;
+}
+
+.none_video svg{
+  height: 12px;
+  width: 12px;
+}
+
+} */
+
+@media only screen and (min-width: 360px) and (max-width: 768px) {
+  .main_row {
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 8px;
+    gap: 0;
+    height: 64px;
+  }
+
+  .heading_logo_div {
+    /* grid-row: 1 / 2;
+    grid-column: 1 / 3; */
+    cursor: pointer;
+  }
+
+  .search_bar_div {
+    /* grid-row: 2 / 3;
+    grid-column: 1 / 4; */
+    display: inline-block;
+  }
+
+  .search_input {
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home {
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav {
+    display: none;
+    /* grid-column: 4 / 6;
+    grid-row: 1 / 2; */
+  }
+
+  .second_row {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 9px;
+    /* right: -8px; */
+    padding: 12px;
+    /* width: 154%; */
+    height: 100vh;
+    grid-column: auto;
+  }
+
+  .hamburger_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* grid-row: 2 / 3;
+    grid-column: 5 / 6; */
+  }
+
+  .second_row.showMenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .para_p,
+  .books_div,
+  .videos_div,
+  .eBooks_div,
+  .all_icon_div {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    /* padding: 14px 0 0 0; */
+  }
+  .test_pass_button,
+  .book_link,
+  .video_link,
+  .eBook_link {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .none_video {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0 0 0 4px;
+  }
+
+  .blog_li {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .none_video svg {
+    height: 16px;
+    width: 14px;
+  }
+
+  .test_pass_li {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .icon_user {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+.showMenu {
+  display: block !important;
+}
+  
+}
+
+@media only screen and (min-width: 210px) and (max-width: 359px) {
+  .main_row {
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 8px;
+    gap: 0;
+    height: 64px;
+  }
+
+  .heading_logo_div {
+    /* grid-row: 1 / 2;
+    grid-column: 1 / 3; */
+    cursor: pointer;
+  }
+
+  .search_bar_div {
+    /* grid-row: 2 / 3;
+    grid-column: 1 / 4; */
+    display: inline-block;
+  }
+
+  .search_input {
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home {
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav {
+    display: none;
+    /* grid-column: 4 / 6;
+    grid-row: 1 / 2; */
+  }
+
+  .second_row {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 9px;
+    grid-column: auto;
+    width: 100%;
+    background-color: #4f6ec6;
+    color: #fff;
+    height: 100vh;
+  }
+
+  .hamburger_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* grid-row: 2 / 3;
+    grid-column: 5 / 6; */
+  }
+
+  .second_row.showMenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .para_p,
+  .books_div,
+  .videos_div,
+  .eBooks_div,
+  .all_icon_div {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    /* padding: 14px 0 0 0; */
+  }
+  .test_pass_button,
+  .book_link,
+  .video_link,
+  .eBook_link {
+    font-size: 20px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .none_video {
+    font-size: 20px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0 0 0 4px;
+  }
+
+  .blog_li {
+    font-size: 20px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .none_video svg {
+    height: 16px;
+    width: 14px;
+  }
+
+  .test_pass_li {
+    font-size: 20px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .icon_user {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  .showMenu {
+    display: block !important;
+  }
+}
+
+/* @media only screen and (min-width:375px) and (max-width:667px){
+  .main_row {
+    display: grid;    
+    grid-template-columns: 1fr 2fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    padding: 8px;
+    gap: 0;
+  }
+
+  .heading_logo_div {
+    grid-row: 1/2;
+    grid-column: 1/5;
+    cursor: pointer;
+  }
+
+  .heading_logo_div a{
+    display: inline-block;
+  }
+
+  .heading_logo_div img{
+    width: 100%;
+    height: 32px;
+  }
+
+  .search_bar_div{
+    display: inline-block;
+    grid-row: 2/3;
+    grid-column: 1/4;
+  }
+
+  .search_input {
+    grid-row: 2;
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home{
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav{
+    grid-column: 4/6;
+    grid-row: 1/2;
+  }
+
+  .nav img{
+    width: 30%;
+    margin-top: 4%;
+  }
+
+  .second_row {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 56px;
+    right: -121px;
+    padding-left: 8px;
+  }
+
+  .hamburger_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-row: 2/3;
+    grid-column: 5/6;
+  }
+
+  .second_row.showMenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .user_menu {
+    margin-right: 0;
+  }
+
+.test_pass_button,
+.book_link,
+.video_link,
+.eBook_link{
+  font-size: 14px;
+}
+
+.none_video{
+  font-size: 14px;
+}
+
+.blog_li{
+  font-size: 14px;
+}
+
+.none_video svg{
+  height: 12px;
+  width: 12px;
+}
+} */
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+  .main_row {
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 8px;
+    gap: 0;
+    height: 64px;
+  }
+
+  .heading_logo_div {
+    /* grid-row: 1 / 2;
+    grid-column: 1 / 3; */
+    cursor: pointer;
+  }
+
+  .search_bar_div {
+    /* grid-row: 2 / 3;
+    grid-column: 1 / 4; */
+    display: inline-block;
+  }
+
+  .search_input {
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home {
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav {
+    display: none;
+    /* grid-column: 4 / 6;
+    grid-row: 1 / 2; */
+  }
+
+  .second_row {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 9px;
+    /* right: -8px; */
+    padding: 12px;
+    /* width: 154%; */
+    height: 100vh;
+    grid-column: auto;
+  }
+
+  .hamburger_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* grid-row: 2 / 3;
+    grid-column: 5 / 6; */
+  }
+
+  .second_row.showMenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .para_p,
+  .books_div,
+  .videos_div,
+  .eBooks_div,
+  .all_icon_div {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    /* padding: 14px 0 0 0; */
+  }
+  .test_pass_button,
+  .book_link,
+  .video_link,
+  .eBook_link {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    /* padding: 14px 0 0 0; */
+  }
+
+  .none_video {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    /* padding: 14px 0 0 0; */
+  }
+
+  .blog_li {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    /* padding: 14px 0 0 0; */
+  }
+
+  .none_video svg {
+    height: 16px;
+    width: 14px;
+  }
+
+  .test_pass_li {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    /* padding: 14px 0 0 0; */
+  }
+
+  .icon_user {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    /* padding: 14px 0 0 0; */
+  }
+  .showMenu {
+    display: block !important;
+  }
+}
+
+/* @media (min-width: 1550px) {
+  .header4 {
+    height: 8rem;
+  }
+  .headerimage img {
+    width: 60%;
+  }
+
+  .headerimage {
+    padding-top: 3%;
+  }
+} */
+
+@media only screen and (min-width: 1024px) and (max-width: 1066px) {
+  .main_row {
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 8px;
+    gap: 0;
+    height: 64px;
+  }
+
+  .heading_logo_div {
+    /* grid-row: 1 / 2;
+    grid-column: 1 / 3; */
+    cursor: pointer;
+  }
+
+  .search_bar_div {
+    /* grid-row: 2 / 3;
+    grid-column: 1 / 4; */
+    display: inline-block;
+  }
+
+  .search_input {
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home {
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav {
+    display: none;
+    /* grid-column: 4 / 6;
+    grid-row: 1 / 2; */
+  }
+
+  .second_row {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 9px;
+    /* right: -8px; */
+    padding: 12px;
+    /* width: 154%; */
+    height: 100vh;
+    grid-column: auto;
+  }
+
+  .hamburger_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* grid-row: 2 / 3;
+    grid-column: 5 / 6; */
+  }
+
+  .second_row.showMenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .para_p,
+  .books_div,
+  .videos_div,
+  .eBooks_div,
+  .all_icon_div {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  .test_pass_button,
+  .book_link,
+  .video_link,
+  .eBook_link {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .none_video {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .blog_li {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .none_video svg {
+    height: 16px;
+    width: 14px;
+  }
+
+  .test_pass_li {
+    font-size: 17px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .icon_user {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  .showMenu {
+    display: block !important;
+  }
+}
+
+/* @media (min-width: 1367px) and (max-width: 1600px) {
+  .main_row {
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 8px;
+    gap: 0;
+    height: 64px;
+  }
+
+  .heading_logo_div {
+    cursor: pointer;
+  }
+
+  .search_bar_div {
+    display: inline-block;
+  }
+
+  .search_input {
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home {
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .second_row {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 9px;
+    padding: 12px;
+    height: 100vh;
+    grid-column: auto;
+  }
+
+  .hamburger_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .second_row.showMenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .para_p,
+  .books_div,
+  .videos_div,
+  .eBooks_div,
+  .all_icon_div {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .test_pass_button,
+  .book_link,
+  .video_link,
+  .eBook_link {
+    font-size: 18px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .none_video {
+    font-size: 18px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .blog_li {
+    font-size: 18px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .none_video svg {
+    height: 16px;
+    width: 13px;
+  }
+
+  .test_pass_li {
+    font-size: 18px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .icon_user {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+} */
+
+/* @media only screen and (min-width: 1600px) and(max-width:1900px) {
+  .main_row {
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 8px;
+    gap: 0;
+    height: 64px;
+  }
+
+  .heading_logo_div {
+    cursor: pointer;
+  }
+
+  .search_bar_div {
+    display: inline-block;
+  }
+
+  .search_input {
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home {
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav {
+    display: none;
+
+    .second_row {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 9px;
+      padding: 12px;
+      height: 100vh;
+      grid-column: auto;
+    }
+
+    .hamburger_icon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .second_row.showMenu {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .para_p,
+    .books_div,
+    .videos_div,
+    .eBooks_div,
+    .all_icon_div {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .test_pass_button,
+    .book_link,
+    .video_link,
+    .eBook_link {
+      font-size: 18px;
+      font-variant: all-petite-caps;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .none_video {
+      font-size: 18px;
+      font-variant: all-petite-caps;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .blog_li {
+      font-size: 18px;
+      font-variant: all-petite-caps;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .none_video svg {
+      height: 16px;
+      width: 13px;
+    }
+
+    .test_pass_li {
+      font-size: 18px;
+      font-variant: all-petite-caps;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .icon_user {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+} */
+
+/* @media only screen and (min-width:1940px) and(max-width:2380px) {
+  .main_row {
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 8px;
+    gap: 0;
+    height: 64px;
+  }
+
+  .heading_logo_div {
+    cursor: pointer;
+  }
+
+  .search_bar_div {
+    display: inline-block;
+  }
+
+  .search_input {
+    width: 100%;
+    height: 30px;
+  }
+
+  .searchicon_home {
+    width: 40px;
+    height: 30px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .second_row {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 9px;
+    padding: 12px;
+    height: 100vh;
+    grid-column: auto;
+  }
+
+  .hamburger_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .second_row.showMenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .para_p,
+  .books_div,
+  .videos_div,
+  .eBooks_div,
+  .all_icon_div {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .test_pass_button,
+  .book_link,
+  .video_link,
+  .eBook_link {
+    font-size: 18px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .none_video {
+    font-size: 18px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .blog_li {
+    font-size: 18px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .none_video svg {
+    height: 16px;
+    width: 13px;
+  }
+
+  .test_pass_li {
+    font-size: 18px;
+    font-variant: all-petite-caps;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .icon_user {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+} */

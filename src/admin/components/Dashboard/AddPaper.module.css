@@ -1,0 +1,188 @@
+/* AddPaper.module.css */
+
+/* .form {
+  }
+  
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .overlay_content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  } */
+
+/* .addPaper { */
+  /* max-width: 800px; */
+  /* margin: 0 auto; */
+/* } */
+
+/* .testTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.testTable th,
+.testTable td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.testTable th {
+  background-color: #007bff;
+  color: white;
+}
+
+.add_show_td > button {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.add_show_td > button:hover {
+  background-color: #0056b3;
+}
+
+.paginationItem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  margin: 0 3px;
+  cursor: pointer;
+  margin-top: 10px;
+  border: 1px solid grey;
+  border-radius: 5px;
+} */
+
+
+
+
+/* AddPaper.module.css */
+
+.form {
+  max-width: 100%;
+  margin: 0 auto;
+  overflow-x: auto;
+  /* padding: 20px; */
+}
+
+.add_paper_h1 {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color:#787878;
+}
+
+.testTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow-x: auto; /* Enable horizontal scrolling for small screens */
+}
+
+.testTable th,
+.testTable td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.testTable th {
+  background-color: #007bff;
+  color: white;
+}
+
+
+.add_show_td > button {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.add_show_td > button:hover {
+  background-color: #0056b3;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.pagination ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap; /* Allow pagination items to wrap to the next line on small screens */
+}
+
+.paginationItem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  margin: 0 3px;
+  cursor: pointer;
+  border: 1px solid grey;
+  border-radius: 5px;
+}
+
+/* Media Queries for Responsive Design */
+@media screen and (max-width: 768px) {
+  .testTable th,
+  .testTable td {
+    padding: 8px;
+  }
+
+  .add_show_td > button {
+    padding: 6px 10px;
+    margin-right: 3px;
+  }
+
+  .paginationItem {
+    padding: 3px 8px;
+    margin: 0 2px;
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .add_show_td > button {
+    padding: 5px 8px;
+    margin-right: 2px;
+    font-size: 12px;
+  }
+
+  .paginationItem {
+    padding: 2px 6px;
+    margin: 0 1px;
+    font-size: 12px;
+  }
+}

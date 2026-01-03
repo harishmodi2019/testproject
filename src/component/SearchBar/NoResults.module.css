@@ -1,0 +1,112 @@
+/* Container */
+.noResultsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+  }
+  
+  /* Main Content */
+  .mainContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+  }
+  
+  .noResultsImage {
+    width: 80px;
+    height: auto;
+    margin-bottom: 0.5rem;
+    border-radius: 50%;
+  }
+  
+  .mainMessage h2 {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+  }
+  
+  .mainMessage .query {
+    color: red;
+  }
+  
+  .suggestionText {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.4;
+    max-width: 600px;
+  }
+  
+  /* Refine Search */
+  .refineSearch {
+    text-align: left;
+    width: 100%;
+    max-width: 800px;
+  }
+  
+  .refineSearch h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .refineSearch ul {
+    list-style-type: disc;
+    margin-left: 1.5rem;
+    font-size: 0.9rem;
+    color: #444;
+    padding-left: 1rem;
+  }
+  
+  /* Suggestions */
+  .suggestions {
+    text-align: left;
+    width: 100%;
+    max-width: 800px;
+  }
+  
+  .suggestions h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .suggestionCards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0.5rem;
+    width: 120px;
+    height: 150px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .card img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 0.5rem;
+  }
+  
+  .card p {
+    font-size: 0.9rem;
+    color: #333;
+    margin: 0;
+    text-align: center;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }

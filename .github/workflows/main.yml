@@ -1,0 +1,72 @@
+name: Deploy React App to ECS with SonarCloud Analysis
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Checkout code
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      # Step 2: Configure AWS Credentials
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v2
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      # Step 3: Install dependencies
+      - name: Install Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: "16"
+
+      - name: Install dependencies
+        run: npm install
+
+        # Step 4: Run DeepSource Analysis
+      - name: Install and Run DeepSource Analysis
+        run: |
+          curl https://deepsource.io/cli | sh
+          export PATH=$PATH:./bin
+          export DEEPSOURCE_TOKEN=${{ secrets.DEEPSOURCE_TOKEN }}
+          ./bin/deepsource auth login --with-token ${{ secrets.DEEPSOURCE_TOKEN }}
+            deepsource auth login --help  
+          ./bin/deepsource auth status
+          ./bin/deepsource config validate
+
+      # Step 5: Log in to Amazon ECR
+      - name: Log in to Amazon ECR
+        run: |
+          aws ecr get-login-password --region ${{ secrets.AWS_REGION }} | docker login --username AWS --password-stdin ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com
+
+      # Step 6: Build, Tag, and Push Docker Image
+      - name: Build, Tag, and Push Docker Image
+        run: |
+          docker build -t test-portal-test-project:${{ github.sha }} .
+          docker tag test-portal-test-project:${{ github.sha }} ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/test-portal-test-project:latest
+          docker push ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/test-portal-test-project:latest
+
+      # Step 7: Update ECS Service to Use the New Image
+      - name: Debug ECS Secrets
+        run: |
+          echo "ECS Cluster Name: ${{ secrets.ECS_CLUSTER_NAME }}"
+          echo "ECS Service Name: ${{ secrets.ECS_SERVICE_NAME }}"
+          echo "AWS Region: ${{ secrets.AWS_REGION }}"
+
+      - name: Update ECS Service
+        run: |
+          echo "Updating ECS Service with the latest image..."
+          aws ecs update-service \
+            --cluster ${{ secrets.ECS_CLUSTER_NAME }} \
+            --service ${{ secrets.ECS_SERVICE_NAME }} \
+            --force-new-deployment \
+            --region ${{ secrets.AWS_REGION }}
+          echo "ECS Service updated successfully!"

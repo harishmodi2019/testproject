@@ -1,0 +1,22 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow: /paymentsuccess
+Disallow: /admin/*
+
+# Block query parameters
+Disallow: /*?*
+
+# Allow essential assets
+Allow: /assets/
+Allow: /images/
+Allow: /js/
+Allow: /css/
+
+# Block unnecessary file types
+Disallow: /*.pdf$
+Disallow: /*.mp4$
+Disallow: /*.jpg$
+Disallow: /*.png$
+
+# Sitemap declaration
+Sitemap: https://testportal.ssccglpinnacle.com/sitemap.xml

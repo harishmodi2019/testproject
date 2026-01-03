@@ -1,0 +1,4 @@
+.basic_intro_section {
+  display: flex;
+  flex-direction: column;
+}

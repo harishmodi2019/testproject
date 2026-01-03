@@ -1,0 +1,167 @@
+/* Platform Container Styling */
+.main-div {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+/* Title Styling */
+.plateform-span {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #343a40;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Platform Items Styling */
+.p-div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Space between items */
+}
+
+.content-div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.content-div:hover {
+  background-color: #e9ecef; /* Light gray on hover */
+}
+
+.content-div img {
+  width: 40px; /* Adjust size of icons */
+  height: 40px;
+}
+
+.text-span {
+  font-size: 1rem;
+  color: #495057;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767px) {
+  .main-div {
+    padding: 10px;
+  }
+
+  .content-div {
+    padding: 8px;
+  }
+
+  .content-div img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .text-span {
+    font-size: 0.9rem;
+  }
+}
+
+/* .main-div {
+    padding: 20px;
+    background-color: #f8f9fa; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.plateform-span {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #343a40;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.p-div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.content-div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.content-div:hover {
+    background-color: #e9ecef; 
+}
+
+.content-div img {
+    width: 40px; 
+    height: 40px;
+}
+
+.text-span {
+    font-size: 1rem;
+    color: #495057;
+}
+
+@media (max-width: 767px) {
+    .main-div {
+        padding: 10px;
+    }
+    
+    .content-div {
+        padding: 8px;
+    }
+
+    .content-div img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .text-span {
+        font-size: 0.9rem;
+    }
+} */
+
+/* .main-div {
+    margin: 5%;
+}
+
+.p-div {
+    background: #E1E3EA;
+    border-radius: 6px;
+    padding: 32px;
+}
+
+.plateform-span {   
+    font-family: serif;
+    color: #737171;
+    font-size: 36px;
+    padding-left: 35px;
+    font-weight: 700;
+}
+
+.content-div {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.text-span {
+    font-family: serif;
+    color: #737171;
+    font-weight: 500;
+    margin-left: 15px;
+    font-size: 32px;
+    height: 100%;
+} */

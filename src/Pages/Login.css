@@ -1,0 +1,121 @@
+/* Container and Row Styling */
+
+.parent-div {
+  margin: 20px auto;
+}
+
+.login-form {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+  color: #343a40;
+  font-size: 1.5rem;
+}
+
+.nav-buttons {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.nav-item {
+  padding: 10px 0;
+  text-align: center;
+}
+
+.nav-item .btn-link {
+  text-decoration: none;
+  color: #495057;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.nav-item.active {
+  background-color: #e9ecef;
+  border-bottom: 2px solid #007bff;
+}
+
+.email-submit-btn,
+.login-submit-btn,
+.forgot-password-btn,
+.login-with-gmail-btn,
+.register-btn,
+.login-btn {
+  font-size: 1rem;
+  padding: 10px 0;
+}
+
+.get-otp-btn,
+.email-submit-btn,
+.login-submit-btn {
+  margin: 10px 0;
+  width: 100%;
+}
+
+.input-field {
+  margin: 10px 0;
+}
+
+.forgot-password-btn {
+  text-align: right;
+  margin-top: 5px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767px) {
+  .login-form {
+    padding: 15px;
+  }
+}
+
+/* Container and Row Styling
+.login-form {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h2 {
+    margin-bottom: 20px;
+    color: #343a40;
+    font-size: 1.5rem;
+}
+
+.login-form .form-group {
+    margin-bottom: 20px;
+}
+
+.login-form .btn-primary {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.login-form .btn-link {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.register-btn,
+.login-btn {
+    font-size: 1rem;
+}
+
+.get-otp-btn,
+.email-submit-btn,
+.login-submit-btn {
+    margin-top: 10px;
+    width: 100%;
+}
+
+@media (max-width: 767px) {
+    .login-form {
+        padding: 15px;
+    }
+} */

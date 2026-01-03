@@ -1,0 +1,18 @@
+.term_condition_main_div{
+    margin-top: 1rem;
+    font-size: 14px;
+}
+
+.term_condition_main_div h1{
+    font-size: 20px;
+    color: black;
+}
+
+.term_condition_main_div h2{
+    font-size: 20px;
+    color: black;
+}
+
+.term_condition_main_div strong{
+    font-size: 14px;
+}

@@ -1,0 +1,31 @@
+.sol-report {
+    cursor: pointer;
+  }
+
+  .TooltipOverlay{
+    position: relative;
+  }
+  
+  .tooltip {
+    position: absolute;
+    right: -500px;
+    z-index: 1070;
+    display: block;
+    font-size: 0.875rem;
+    word-wrap: break-word;
+    opacity: 0.9;
+  }
+  
+  .tooltip p {
+    margin: 0;
+    padding: 8px;
+    cursor: pointer;
+    color: white;
+    background-color: black;
+    border-radius: 4px;
+  }
+  
+  .tooltip p:hover {
+    background-color: darkgray;
+  }
+  

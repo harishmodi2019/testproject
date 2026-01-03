@@ -1,0 +1,201 @@
+.container {
+  width: auto;
+  height: auto;
+  box-shadow: 1px 1px 1px (0, 0, 0, 0.5);
+  background-color: rgb(247, 247, 247);
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding: 12px;
+}
+.TierCard_heading_section {
+  background-color: #bcceec;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  height: 4.5rem;
+  border-radius: 15px 15px 0px 0px;
+}
+.exam_icon_title {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 24px;
+}
+
+.left {
+  text-align: left;
+}
+
+.left img{
+  vertical-align: baseline;
+}
+
+.right {
+  text-align: right;
+  background-color: #77a7ff;
+  color: #fff;
+  width: 66px;
+  height: 22px;
+  font-size: 14px;
+  padding: 0 6px 0px 0px;
+  letter-spacing: 1px;
+  border-radius: 24px 0px 0px 24px;
+}
+
+.TierCard_describe_category {
+  width: 100%;
+  font-size: 22px;
+  color: #000;
+}
+.TierCard_card_description_section {
+  border: 1px solid lightsteelblue;
+  border-radius: 0px 0px 15px 15px;
+}
+.TierCard_card_description_section h5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 17px;
+  margin: 8px 16px 8px 0px;
+}
+.TierCard_basic_list_item {
+  font-size: 13px;
+  flex-direction: column;
+  display: inline-flex;
+  /* gap: 1rem; */
+  list-style: none;
+  color: rgb(68, 68, 68);
+}
+
+.TierCard_card_footer_section{
+  margin: 10px 0 20px 0;
+}
+
+.TierCard_card_btn_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.TierCard_buy_now_section {
+  background-color: #aac9ff;
+  /* box-shadow: 1px 1px 1px 1px rgba(1, 1, 1, 0.5); */
+  color: white;
+  border: none;
+  width: 142px;
+  font-size: 15px;
+  color: #000;
+}
+
+.TierCard_buy_now_section:hover {
+  background-color: #3578e5;
+  color: #000;
+}
+
+.TierCard_show_more_btn {
+  background-color: lightsteelblue;
+  color: #000;
+  padding: 8px;
+  font-size: 15px;
+  border: none;
+  width: 134px;
+  border-radius: 18px;
+}
+
+.TierCard_show_more_btn:hover {
+  background-color: #56b9c6ff;
+  color: #fff;
+}
+
+.price_sub_section {
+  display: flex;
+  margin-left: 3rem;
+  flex-direction: row;
+  gap: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.strike_through_section {
+  text-decoration: line-through;
+  color: black;
+}
+
+.TierCard_footer_sub_section p {
+  font-size: 13px;
+  color: seagreen;
+  cursor: pointer;
+  text-align: center;
+}
+
+.sub_list_item {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.check_box_img{
+  height: 11px;
+  width: 11px;
+  margin: 6px 0 0 0;
+}
+
+.sub_list_item p{
+  font-size: 14.5px;
+  color: #000;
+}
+
+/* .coupen_card_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.coupen_card_div p{
+  font-size: 13px;
+  color: seagreen;
+}
+
+.aply_coupen_card_btn{
+  height: 28px;
+  width: 80px;
+  font-size: 13px;
+  border: none;
+} */
+
+.scratch_card_div {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin: 0 0 0 26px;
+  height: 34px;
+}
+.scratch_card_div p {
+  font-size: 12px;
+  color: seagreen;
+}
+.apply_code_btn {
+  height: 18px;
+  background: #80848fff;
+  color: rgb(228, 226, 226);
+  font-size: 10px;
+  font-weight: lighter;
+  width: 68px;
+  cursor: pointer;
+  border: none;
+}
+
+
+
+
+@media only screen and (min-width:320px) and (max-width:900px){
+  .container{
+    padding: 8px;
+  }
+}

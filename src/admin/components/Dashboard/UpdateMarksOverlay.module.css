@@ -1,0 +1,121 @@
+.backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.5); /* Darker backdrop for better visibility */
+  }
+  
+  .updateOverlayModel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    width: 400px;
+    max-width: 90%;
+    height: auto;
+    overflow-y: auto; /* Scroll if content exceeds height */
+  }
+  
+  .header_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e1e1e1;
+    padding-bottom: 10px;
+  }
+  
+  .header_section h4 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+  }
+  
+  .header_section svg {
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: transform 0.2s;
+  }
+  
+  .header_section svg:hover {
+    transform: scale(1.1);
+  }
+  
+  .marks_section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 15px 0;
+  }
+  
+  .marks_section label {
+    font-weight: 500;
+    color: #444;
+    margin-bottom: 5px;
+  }
+  
+  .marks_section input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+  }
+  
+  .marks_section input:focus {
+    border-color: #007bff;
+    outline: none;
+  }
+  
+  .footer_section {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+  }
+  
+  .footer_section > button {
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .footer_section > button:last-of-type {
+    background-color: #007bff;
+    color: #fff;
+  }
+  
+  .footer_section > button:last-of-type:hover {
+    background-color: #0056b3;
+  }
+  
+  .footer_section > button:first-of-type {
+    background-color: #f8f9fa;
+    color: #333;
+  }
+  
+  .footer_section > button:first-of-type:hover {
+    background-color: #e2e6ea;
+  }
+  
+  .spinner-border {
+    width: 3rem;
+    height: 3rem;
+    border-width: 0.3em;
+    margin: 0 auto;
+  }
+  

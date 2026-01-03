@@ -1,0 +1,8 @@
+.editorContainer {
+    /* position: relative; */
+    z-index: 1;
+}
+
+.wrs_editor .wrs_tickContainer {
+    display: none;
+}

@@ -1,0 +1,74 @@
+/* style={{border:"none", background:"none", color:"#fff", fontSize:"16px"}}
+style={{border:"none", background:"none", color:"#fff", fontSize:"16px"}} */
+
+.login_singup{
+    border: none;
+    background: none;
+    color: #fff;
+    font-size: 16px;
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1040px){
+    .login_logout_div{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        /* padding: 14px 0 0 0; */
+    }
+    .login_singup{
+        font-size: 17px;
+        font-variant: all-petite-caps;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+}
+
+@media only screen and (min-width: 360px) and (max-width: 768px){
+    .login_logout_div{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        /* padding: 14px 0 0 0; */
+    }
+    .login_singup{
+        font-size: 17px;
+        font-variant: all-petite-caps;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media only screen and (min-width: 1040px) and (max-width: 1066px){
+    .login_logout_div{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        /* padding: 14px 0 0 0; */
+    }
+    .login_singup{
+        font-size: 17px;
+        font-variant: all-petite-caps;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media only screen and (min-width: 210px) and (max-width: 359px){
+    .login_logout_div{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        /* padding: 14px 0 0 0; */
+    }
+    .login_singup{
+        font-size: 15px;
+        font-variant: all-petite-caps;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}

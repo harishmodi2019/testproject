@@ -1,0 +1,4 @@
+.individual_descrption_card_section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}

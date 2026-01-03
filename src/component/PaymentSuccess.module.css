@@ -1,0 +1,36 @@
+.payment_container {
+  max-width: 600px; /* Reduce the width of the container */
+  margin: 20px auto; /* Center the container */
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  text-align: center; /* Center-align text */
+}
+
+.details_table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.details_table td {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.details_table td:first-child {
+  font-weight: bold;
+  background-color: #f0f0f0;
+}
+
+.check_icon {
+  width: 100px; /* Set the width of the check image */
+  height: auto;
+  margin: 10px 0; /* Add spacing around the image */
+}
+
+.failed_message {
+  color: red;
+}

@@ -1,0 +1,394 @@
+.globalSearchContainer {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    position: relative;
+    top: 8.5rem;
+    margin-bottom: 5rem;
+    padding: 20px; 
+    min-height: calc(100vh - 8.5rem - 6rem);
+    box-sizing: border-box;
+  }
+  
+  
+   
+  /* Sidebar styling */
+  .globalSearchSidebar {
+    width: 20%;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: fit-content;
+  }
+  
+  .globalSearchSidebar h3 {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+  }
+  
+  .globalSearchSidebar h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+  
+  .globalSearchSidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .globalSearchSidebar ul li {
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333;
+  }
+  
+  .globalSearchSidebar ul li:hover,
+  .globalSearchSidebar ul li.active {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  /* Main content styling */
+  .globalSearchMain {
+    width: 75%;
+  }
+  
+  .globalSearchMain h4 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .globalSearchCardContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  /* Cards for books, eBooks, and video courses */
+  .globalSearchBookCard,
+  .globalSearchEbookCard,
+  .globalSearchVideoCard {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .globalSearchBookCard:hover,
+  .globalSearchEbookCard:hover,
+  .globalSearchVideoCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Card content styling */
+  .globalSearchCardImage {
+    max-width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+  
+  .globalSearchCardTitle {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+  }
+  
+  .globalSearchCardAuthor,
+  .globalSearchCardInstructor {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+  }
+  
+  .globalSearchCardPrice {
+    font-size: 14px;
+    color: #28a745;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .globalSearchCardLinks a {
+    margin: 0 5px;
+    text-decoration: none;
+    color: #007bff;
+    font-size: 14px;
+  }
+  
+  .globalSearchCardLinks a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Trending Searches Styling */
+  .globalSearchTrending {
+    margin-top: 20px;
+  }
+  
+  .globalSearchTrending h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .globalSearchTrending ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .globalSearchTrending ul li {
+    font-size: 14px;
+    color: #007bff;
+    cursor: pointer;
+    margin-bottom: 5px;
+  }
+  
+  .globalSearchTrending ul li:hover {
+    text-decoration: underline;
+  }
+  
+  /* Sort By Filter */
+  .globalSearchSortBy {
+    margin-top: 20px;
+  }
+  
+  .globalSearchSortBy select {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+  }
+  
+  .globalSearchSortBy select:hover {
+    border-color: #007bff;
+  }
+  
+  /* Filters for Ratings */
+  .globalSearchFilters {
+    margin-top: 20px;
+  }
+  
+  .globalSearchFilters ul {
+    padding: 0;
+    list-style: none;
+  }
+  
+  .globalSearchFilters ul li {
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    border-radius: 5px;
+  }
+  
+  .globalSearchFilters ul li:hover {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  /* Loading Spinner */
+  .globalSearchLoading {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007bff;
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .globalSearchContainer {
+      flex-direction: column;
+      margin: 20px;
+    }
+  
+    .globalSearchSidebar {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+  
+    .globalSearchMain {
+      width: 100%;
+    }
+  }
+  
+  .globalSearchCard {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    background-color: #fff;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .globalSearchCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .globalSearchTag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ff4d4d;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
+  
+  .trandingSearchDiv{
+    display: flex;
+  }
+  
+  .trandingSearchitem{
+    padding-left: 10px ;
+  }
+  
+  
+  /* Applied Conditions Section */
+  .appliedConditions {
+    display: flex;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    gap: 15px;
+    text-transform: capitalize;
+    white-space: nowrap;
+    margin-top: 75px;
+  }
+  
+  .appliedConditionItem {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+  }
+  
+  .appliedConditionItem::before {
+    content: "•";
+    color: #007bff;
+    font-weight: bold;
+  }
+  .highlight {
+    background-color: yellow;
+    font-weight: bold;
+  }
+  
+  .scrollToBottomContainer {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+  }
+  
+  .scrollToBottom {
+    background-color: #008cba;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    position: fixed;
+    border-radius:22px;
+    right:0%;
+    z-index: 100;
+  }
+  
+  .scrollToBottom:hover {
+    background-color: #005f7a;
+  }
+  
+  .scrollToTopContainer {
+    display: flex;
+    justify-content: end;
+    margin: 10px 0;
+    z-index: 1001;
+  }
+  
+  .scrollToTop {
+    background-color: #008cba;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 22px;
+  }
+  
+  .scrollToTop:hover {
+    background-color: #005f7a;
+  }
+  .testPassTag {
+    background-color: #2db0e4; /* Sky Blue */
+  }
+  
+  .bookTag {
+    background-color: #00008b; /* Dark Blue */
+    background-color: #32cd32;
+  }
+  
+  .videoTag {
+    background-color: #ffd700; /* Yellow */
+    background-color: #ff0000; /* Red */
+  }
+  
+  .ebookTag {
+    background-color: #32cd32; /* Green */
+    background-color: #2db0e4;
+    background-color: #FF69B4;
+  }
+  
+  .typingTag {
+    background-color: #ff0000; /* Red */
+    background-color: #ffd700; /* Yellow */
+  }
+  .orangeText {
+  
+    font-weight: 600;
+    padding: 5px;
+  }
+  
+  .showMoreButton {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #007bff;
+    background-color: #387D91;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .showMoreButton:hover {
+    background-color: #0056b3;
+    background-color: #6FAAB1;
+  }

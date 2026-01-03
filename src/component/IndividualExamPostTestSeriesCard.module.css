@@ -1,0 +1,118 @@
+.container {
+  width: 20rem;
+  height: auto;
+  box-shadow: 1px 1px 1px (0, 0, 0, 0.5);
+  background-color: rgb(247, 247, 247);
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 10px; /* Adjust margin as needed */
+  margin-bottom: 24px;
+  box-shadow: 0px 7px 2.5px #aac9ff;
+}
+
+.IndividualExam_heading_section {
+  background-color: #aac9ff;
+  height: 3rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.IndividualExam_describe_category {
+  width: 100%;
+  font-size: 15px;
+  color: #000;
+}
+
+.IndividualExam_card_description_section {
+  gap: 2rem;
+  flex-direction: column;
+}
+
+.IndividualExam_card_description_section h5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  margin: 8px 16px 8px 0px;
+}
+
+.IndividualExam_basic_list_item {
+  font-size: 13px;
+  flex-direction: column;
+  display: inline-flex;
+  gap: 1rem;
+  color: rgb(68, 68, 68);
+}
+
+.individual_list_item {
+  display: inline-flex;
+  color: rgb(104, 103, 103);
+}
+
+.card_footer_section {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(127, 154, 226);
+  color: white;
+}
+
+.IndividualExam_card_btn_div {
+  margin: 14px 10px 21px 10px;
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+}
+
+.IndividualExam_buy_section {
+  background-color: #aac9ff;
+  box-shadow: 1px 1px 1px 1px rgba(1, 1, 1, 0.5);
+  color: white;
+  border: none;
+  width: 142px;
+  font-size: 15px;
+  color: #000;
+}
+
+.IndividualExam_buy_section:hover {
+  background-color: #3578e5;
+  color: #000;
+}
+
+.IndividualExam_show_more_btn {
+  background-color: #aac9ff;
+  box-shadow: 1px 1px 1px 1px rgb(1, 1, 1, 0.5);
+  color: #000;
+  border: none;
+  font-size: 14px;
+  width: 142px;
+  right: 0;
+}
+
+.IndividualExam_show_more_btn:hover {
+  background-color: #3578e5;
+  color: #000;
+}
+
+.price_sub_section {
+  display: flex;
+  margin-left: 3rem;
+  flex-direction: row;
+  gap: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.strike_through_section {
+  text-decoration: line-through;
+  color: black;
+}
+
+.IndividualExam_footer_sub_section p {
+  font-size: 13px;
+  color: seagreen;
+  text-align: center;
+  cursor: pointer;
+}

@@ -1,0 +1,131 @@
+.student_details_container {
+    width: 80%;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .student_info {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .student_info table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .student_info table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 14px;
+    /* text-align: center; */
+  }
+  
+  .student_info table input {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  .student_info button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+
+  
+  .student_info button:hover {
+    background-color: #0056b3;
+  }
+  
+  .product_lists {
+    margin-top: 30px;
+  }
+  
+  .section {
+    margin-bottom: 30px;
+  }
+
+  
+  .addbutton {
+    padding: 0px 8px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .modal_overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+  }
+  
+  .modal_content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    text-align: center;
+  }
+  
+  .modal_actions {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+  }
+
+  .headers {
+    display:flex;
+    gap:50%;
+  }
+
+
+  .testSeriesContainer {
+    width: 100%; /* Adjust width as necessary */
+  }
+
+  .tableContainer {
+    max-height: 300px; /* Limit the height */
+    overflow-y: auto;  /* Enable vertical scroll */
+    width: 100%;       /* Ensure it takes up full width */
+  }
+  
+  .tableContainer table {
+    width: 100%;       /* Ensure the table also takes full width */
+    border-collapse: collapse; /* Collapse borders for better styling */
+  }
+  
+  .tableContainer th, .tableContainer td {
+    padding: 8px;      /* Add padding to the table cells */
+    text-align: left;  /* Align text to the left */
+  }
+  
+  .tableContainer th {
+    background-color: #f2f2f2; /* Optional: Background color for the header */
+    position: sticky; /* Sticky header */
+    top: 0; /* Keep it at the top when scrolling */
+    z-index: 1; /* Ensure it stays on top of scrolling content */
+    height: 50px;
+  }
+  
+  

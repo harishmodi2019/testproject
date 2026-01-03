@@ -1,0 +1,467 @@
+.nav2 {
+    display: inline-block;
+    position: fixed;
+    margin-top: 7%;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    background-color: #4f6ec6;
+    z-index: 10;
+    position: fixed;
+    padding-bottom: 10px;
+    margin-bottom: 0px;
+  }
+  /* Dropdown Menu Styles */
+  .dropdownMenu {
+    position: absolute;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    right: 1px;
+    top: 40px;
+    z-index: 1000;
+  }
+  
+  .dropdownItem {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: justify;
+  }
+  
+  
+  .dropdownItem:hover {
+    background-color: #555;
+  }
+  
+  /* Transition classes */
+  .dropdownEnter {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  
+  .dropdownEnterActive {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 200ms, transform 200ms;
+  }
+  
+  .dropdownExit {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .dropdownExitActive {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 200ms, transform 200ms;
+  }
+  
+  
+  
+  
+  
+  /* Add your existing styles if any */
+  
+  /* Styles for the modal container */
+  
+  .modal_8 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*border: solid 1px;*/
+    z-index: 10;
+  }
+  
+  .videocourse {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .modal_8_container {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+  }
+  
+  /* Styles for the welcome message */
+  .modal_8 p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: black;
+  }
+  
+  /* Styles for the logout button */
+  .logoutuser,
+  .modal_8 button {
+    background-color: #d9534f;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-right: 10px;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Styles for the close button */
+  .modal_8 button {
+    background-color: #5bc0de;
+  }
+  
+  /* Hover effect for buttons */
+  .modal_8 button:hover,
+  .logoutuser:hover {
+    background-color: #4cae4c;
+  }
+  
+  .nav2 ul {
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    margin-bottom: 0rem;
+    justify-content: space-around;
+  }
+  
+  .navlists {
+    display: flex;
+    padding-left: 0rem;
+    align-items: center;
+    height: 100%;
+    padding: 0 50px;
+  }
+  
+  .navlists li {
+    /* margin-left: 4.2%; */
+    color: white;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  
+  .home {
+    padding-bottom: 5px;
+  }
+  
+  .digital {
+    padding-bottom: 6px;
+  }
+  
+  .upcoming {
+    padding-bottom: 5px;
+  }
+  
+  .book {
+    padding-bottom: 4px;
+  }
+  
+  .line {
+    padding-bottom: 4px;
+  }
+  .imgcollect {
+    height: 20px;
+    width: 20px;
+  }
+  .homeimg {
+    background-color: black;
+    text-decoration: none;
+    padding-bottom: 4px;
+    width: 100%;
+  }
+  
+  .videoicon {
+    padding-bottom: 4px;
+  }
+  .none_video {
+    color: white;
+    text-decoration: none !important;
+  }
+  
+  /* .for_account {
+  } */
+  .user_dropdown {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 92%;
+    color: black;
+    background-color: #c2e2e3;
+    border: darkgrey;
+  }
+  
+  .user_icon {
+    display: flex;
+    align-items: center;
+  }
+
+  /* ****** first letter icon css updated css ******* */
+
+  /* .icon_user_li{
+    position: relative;
+    display: inline-block;
+  } */
+
+  .icon_user {
+    position: relative;
+    display: inline-block;
+  }
+
+  .user_menu {
+    position: absolute;
+    top: 115%;
+    display: flex;
+    right: -40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .latterIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    color: white;
+    background-color: #953595;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: lighter;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    font-family: system-ui;
+  }
+
+  
+  .Dropdown {
+    flex-direction: column;
+  }
+
+  /* .log_in_out_div{
+    border: 1px solid red;
+  } */
+
+  .log_in_out_div button{
+    border: none;
+    border-radius: 4px;
+    width: 88px;
+    font-size: 14px;
+    font-variant: all-petite-caps;
+  }
+  
+  /* .logoutuser {
+  }
+   */
+  @media only screen and (min-width: 540px) and (max-width: 540px) {
+    .nav2 ul {
+      padding-top: 2%;
+      width: 275%;
+  
+      /* overflow-x: scroll; */
+    }
+    .nav2 {
+      margin-top: 5%;
+    }
+  }
+  
+  @media (max-width: 546px) {
+    .navlists li {
+      margin-left: 1%;
+      font-size: 78%;
+      /* width: 15%; */
+      display: flex;
+      /* width: 124px; */
+      display: flex;
+      align-items: center;
+    }
+    .nav2 ul {
+      padding-top: 2%;
+      width: 281%;
+      overflow-x: scroll;
+    }
+  
+    .nav2::-webkit-scrollbar {
+      /* width: 1px; */
+      /* background-color: black; */
+      color: #b6b4b4;
+  
+      /* border: solid 1px!important; */
+      /* border-radius: 20px; */
+    }
+  
+    .nav2::-webkit-scrollbar-thumb {
+      background-color: #888; /* Color of the thumb */
+      border-radius: 5px; /* Roundness of the thumb */
+    }
+  
+    /* .nav2::-webkit-scrollbar-track {
+      border: solid 1px #c0bebe1c;
+    } */
+  
+    .nav2 {
+      margin-top: 17%;
+      /* display: flex; */
+      overflow-x: scroll;
+      /* width: 460%; */
+    }
+  
+    #product-search {
+      font-size: 10px;
+    }
+  
+    .scrollLeftIcon {
+      display: none;
+      position: absolute;
+      color: white;
+      top: 2px;
+    }
+  
+    .scrollRightIcon {
+      display: none;
+      position: absolute;
+      color: white;
+      right: 2px;
+      top: 2px;
+    }
+  }
+  @media (min-width: 547px) and (max-width: 642px) {
+    .navlists li {
+      margin-left: 1%;
+      font-size: 78%;
+      /* width: 15%; */
+      display: flex;
+      /* width: 124px; */
+      display: flex;
+      align-items: center;
+    }
+    .nav2 {
+      margin-top: 13%;
+  
+      /* display: flex; */
+      overflow-x: scroll;
+      /* width: 460%; */
+    }
+    .nav2 ul {
+      padding-top: 2%;
+      width: 166%;
+      overflow-x: scroll !important;
+    }
+  }
+  
+  @media (min-width: 643px) and (max-width: 768px) {
+    .navlists li {
+      margin-left: 1%;
+      font-size: 82%;
+      /* width: 15%; */
+      display: flex;
+      /* width: 124px; */
+      display: flex;
+      align-items: center;
+    }
+    .nav2 ul {
+      padding-top: 2%;
+      width: 150%;
+      overflow-x: scroll;
+      /* border: solid; */
+    }
+    .nav2 {
+      margin-top: 11%;
+      /* display: flex; */
+      overflow-x: scroll;
+      /* width: 460%; */
+    }
+  }
+
+
+  
+  @media only screen and (min-width: 768px) and (max-width: 768px) {
+    /* Your styles here */
+    .nav2 ul {
+      padding-top: 2%;
+      width: 139%;
+      overflow-x: scroll;
+      /* border: solid; */
+    }
+  }
+  
+  @media (min-width: 769px) and (max-width: 980px) {
+    .navlists li {
+      margin-left: 1%;
+      font-size: 86%;
+    }
+    .nav2 ul {
+      padding-top: 2%;
+      width: 150%;
+  
+      /* overflow-x: scroll; */
+    }
+    .nav2 {
+      margin-top: 11%;
+      /* display: flex; */
+      overflow-x: scroll;
+      /* width: 460%; */
+    }
+  }
+  
+  @media (min-width: 981px) and (max-width: 1124px) {
+    .navlists li {
+      margin-left: 1%;
+      font-size: 81%;
+    }
+    .nav2 {
+      margin-top: 8%;
+      /* display: flex; */
+      /* overflow-x: scroll; */
+      /* width: 460%; */
+    }
+  
+    .nav2 ul {
+      padding-top: 1%;
+      /* width: 150%; */
+  
+      /* overflow-x: scroll; */
+    }
+  }
+  
+  @media (min-width: 1125px) and (max-width: 1365px) {
+    .navlists li {
+      margin-left: 1.3%;
+      font-size: 14px;
+    }
+    .nav2 ul {
+      padding-top: 12px;
+    }
+  }
+  
+  @media (min-width: 1367px) and (max-width: 1600px) {
+    .nav2 { 
+      margin-top: 7%;
+    }
+  
+    .nav2 ul {
+      font-size: 17px;
+    }
+    .navlists li {
+      margin-left: 1.7%;
+  
+    }
+  
+  }

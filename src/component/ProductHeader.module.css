@@ -1,0 +1,71 @@
+.component{
+    display: flex;
+    height: 6rem;
+    background-color: rgb(58, 167, 197);
+  }
+  
+  .title {
+    font-size: 24px;
+    text-align: center;
+    padding: 16px 0 0 54px;
+    font-weight: bold;
+    color: white;
+  }
+  
+  .buynow {
+    background-color: #ffee50; /* Yellow background */
+    /* display: flex; Enable flexbox to center the content */
+    justify-content: center; /* Horizontally center the content */
+    align-items: center; /* Vertically center the content */
+    margin-top: 25px;
+    color: black;
+    border: none;
+    padding: 0px 16px;
+    height: 40px;
+    font-size: 1.6rem;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap; /* Prevent text from wrapping */
+    /* overflow: hidden; Hide any overflowing text */
+    /* text-overflow: ellipsis; Add ellipsis if the text overflows */
+    max-width: 400px; /* Set a maximum width if needed */
+    margin: 24px 0 0 42px;
+  }
+  
+  .price {
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    padding: 9px 62px;
+    color: white;
+  }
+  
+  .highlight {
+    color: #FFD700; /* Gold color for "Diwali" */
+  }
+
+
+  @media screen and (min-width:151px) and (max-width: 998px){
+    .component{
+      height: 4.5rem;
+      padding: 8px 0px;
+    }
+    .title{
+      font-size: 13px;
+      padding: 0px 4px;
+    }
+    .price{
+      font-size: 14px;
+      padding: 0px 0px 0px 14px;
+    }
+    .buynow{
+      font-size: 10px;
+      padding: 0px 8px;
+      height: 25px;
+      margin: 8px 0 0 20px;
+    }
+  }
+  
+  

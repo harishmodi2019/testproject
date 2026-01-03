@@ -1,0 +1,62 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 10;
+  background: rgba(105, 105, 105, 0.75);
+}
+
+.updateOverlayModel {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 5vh;
+  background-color: #fff;
+  left: 30%;
+  z-index: 100;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 8px;
+  gap: 15px;
+  height: 45vh;
+  width: 42%;
+}
+
+.choose_range {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(224, 221, 221);
+}
+
+.choose_subject {
+  border-bottom: 1px solid rgb(201, 200, 200);
+  display: flex;
+  flex-direction: column;
+}
+
+.choose_subject > select {
+  outline: none;
+  height: 2rem;
+  border-radius: 5px;
+}
+
+.header_section {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(221, 220, 220);
+}
+
+.footer_section {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.footer_section > button {
+  border-radius: 5px;
+  height: 35px;
+  border: none;
+}

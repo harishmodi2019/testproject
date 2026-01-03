@@ -1,0 +1,29 @@
+.working_area_start {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.label_intro_section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.user_input_section {
+  border-radius: 5px;
+  outline: none;
+}
+
+.basic_functionality_of_submit_button {
+  text-align: center;
+}
+
+.save_button {
+  width: 25%;
+  background-color: blue;
+  border-radius: 5px;
+  border: none;
+  height: 3rem;
+}

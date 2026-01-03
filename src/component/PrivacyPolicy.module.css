@@ -1,0 +1,28 @@
+.PrivacyPolicy_div{
+    margin-top: 1.5rem;
+}
+
+.PrivacyPolicy_div h2{
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 3rem;
+}
+
+.PrivacyPolicy_div h3{
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 3rem;
+    color: #4f6ec6;
+}
+
+.PrivacyPolicy_div h4{
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 2rem;
+}
+
+.PrivacyPolicy_div p{
+    font-size: 15px;
+    line-height: 2rem;
+    color: #000;
+}

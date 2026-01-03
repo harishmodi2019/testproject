@@ -1,0 +1,158 @@
+.question_heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1;
+}
+
+.question_heading_select {
+  display: flex;
+  align-items: center;
+  /* justify-content: right; */
+}
+
+/* Styling the select element */
+.select_wrapper {
+  /* Removes the default arrow */
+  /* Removes the default arrow in Safari */
+  /* Removes the default arrow in Firefox */
+  background-color: #fff; /* Background color */
+  border: 1px solid #ccc; /* Border color and width */
+  border-radius: 4px; /* Rounded corners */
+  padding: 7px; /* Padding inside the select box */
+  font-size: 16px; /* Font size */
+  color: #333; /* Text color */
+  width: 100%; /* Full width */
+  max-width: 100px; /* Optional: max width */
+  cursor: pointer; /* Pointer cursor on hover */
+}
+
+/* Adding a custom arrow icon */
+.select_wrapper ::after {
+  content: "\25BC"; /* Unicode for down arrow */
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none; /* Ensures the arrow is not clickable */
+}
+
+/* Wrapper to contain the select element and custom arrow */
+.select_wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.question_heading_select > button {
+  color: #fff;
+  background-color: #00aa00;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin: 10px;
+  width: 130px;
+}
+
+.save_question,
+.save_question:hover {
+  background-color: green;
+}
+
+.editbtn {
+  background-color: #00aa00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.deletebtn {
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.spinner {
+  border: 16px solid #f3f3f3; /* Light grey */
+  border-top: 16px solid #3498db; /* Blue */
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.language-selector {
+  display: flex;
+  align-items: right;
+}
+
+.question_ul {
+  /* border: 1px solid red; */
+  /* width: 1050px; */
+  /* height: 500px; */
+}
+.question_ul img {
+  max-height: 300px;
+  max-width: 650px;
+}
+
+.question_ul li {
+  /* width: 1050px; */
+  /* height: 500px; */
+}
+
+.question_ul img {
+  max-height: 300px;
+  max-width: 650px;
+}
+
+.question_div {
+  /* width: 1050px; */
+  /* border: 1px solid brown; */
+  /* height: 500px; */
+}
+
+.question_div img {
+  /* border: 1px solid green; */
+  max-height: 300px;
+  max-width: 650px;
+}
+.question_div img {
+  /* width: 1050px; */
+  /* border: 1px solid green; */
+  /* height: 500px; */
+}
+
+.solution_div {
+  /* width: 1050px; */
+  /* height: 500px; */
+  /* border: 1px solid orange; */
+}
+
+.solution_div img {
+  max-height: 300px;
+  max-width: 650px;
+  /* border: 1px solid greenyellow; */
+}
+
+.answer_p {
+  /* width: 1050px; */
+  /* height: 500px; */
+  /* border: 1px solid violet; */
+}

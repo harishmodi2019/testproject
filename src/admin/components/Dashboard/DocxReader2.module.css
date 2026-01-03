@@ -1,0 +1,55 @@
+.imageFile {
+    height: 150px;
+    width: 150px;
+    margin: 10px;
+}
+
+.tox .tox-editor-header {
+  display: grid;
+  grid-template-columns: 1fr min-content;
+  z-index: 0;
+}
+
+
+
+/* Editor component */
+
+.editorStyle {
+    /* width: 100%; */
+    /* border: 1px solid green; */
+    /* border-radius: 4px; */
+    /* background-color: #f5f5f5; */
+    /* color: #333; */
+    /* color: green; */
+    /* padding: 10px; */
+    margin: 20px;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+    /* transition: background-color 0.3s ease-in-out; */
+    /* outline: none; */
+  }
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #333;
+  }
+  
+.showTextImage{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.spinner {
+  border: 16px solid #f3f3f3; /* Light grey */
+  border-top: 16px solid #3498db; /* Blue */
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

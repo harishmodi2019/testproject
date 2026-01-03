@@ -1,0 +1,9 @@
+.refund_policy_div{
+    margin-top: 1.5rem;
+}
+
+.refund_policy_div h2{
+    font-size: 25px;
+    font-weight: bold;
+    line-height: 4rem;
+}

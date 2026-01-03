@@ -1,0 +1,35 @@
+.user_list {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.search {
+  margin-bottom: 20px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  border: 1px solid #ccc;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+.pagination button {
+  cursor: pointer;
+  margin: 0 2px;
+}
